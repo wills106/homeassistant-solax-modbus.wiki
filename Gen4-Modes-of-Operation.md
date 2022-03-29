@@ -3,7 +3,7 @@
 For most people, this will be the most common mode of operation.
 In this mode, the home load will come from following sources in the given priority:
 * Solar, for the amount of solar energy available
-* Battery, till the battery reaches the "Selfuse Discharge Min SOC" level
+* Battery, as long as the batery State Of Charge (SOC) is above the "Selfuse Discharge Min SOC" level
 * Grid, for the remaining missing power
 
 Excess solar energy will go to Battery first, till the battery reaches the nearly full level.
