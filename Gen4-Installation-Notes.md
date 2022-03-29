@@ -10,7 +10,7 @@ RS485 cables can be fairly long, so 25 meter or more is possible. You can use th
 
 
 To connect the inverter to your HA, you will need either:
-- A RS485 to Ethernet adapter (cost 25 €) - This is the perferred way
+- A RS485 to Ethernet adapter (cost 25 €) - This is the preferred way
 - A RS485 to USB adapter (cost 2 €) - This is a simple way, but HA may report thousands of warnings "blocking call inside the event loop"
 
 By default, the Solax serial port operates at 19200 baud. We have only tested with this speed.
