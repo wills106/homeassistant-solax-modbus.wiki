@@ -6,8 +6,8 @@ Work in progress, some of this information may be inaccurate
 > For most people, this will be the most common mode of operation.
 In this mode, the home load will come from following sources in the given priority:
 > * Solar, for the amount of solar energy available
-* Battery, as long as the batery State Of Charge (SOC) is above the "Selfuse Discharge Min SOC" level
-* Grid, for the remaining missing power
+> * Battery, as long as the batery State Of Charge (SOC) is above the "Selfuse Discharge Min SOC" level
+> * Grid, for the remaining missing power
 
 > Excess solar energy will go to Battery first, till the battery reaches the nearly full level.
 Once the battery is nearly full (95%), excess energy will go to the grid. Once the battery is completely full, all excess energy will go to the grid.
@@ -17,16 +17,16 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 
 ## Feedin Priority
 > In Feedin Priority mode, the home load comes from following sources in the given priority:
-* Solar
-* Grid
-The battery will not discharge.
+> * Solar
+> * Grid
+> The battery will not discharge.
 
-Excess solar energy will go to the grid. If the grid power has been limited with the "Export Control User Limit" parameter, the remaining surplus power will go to the battery.
+> Excess solar energy will go to the grid. If the grid power has been limited with the "Export Control User Limit" parameter, the remaining surplus power will go to the battery.
 
 
 
 ## Manual Mode
 > Manual mode has 3 sub-modes ("Manual Mode Select"):
-* Stop Charge and Discharge: The charger/discharger part of the Solax device is inactive. Afaik, this does not mean that the PV subsystem stops delivering energy to the home load and grid.
-* Force Charge: the batteries will be charged from the grid (and solar?), but limited by the "Battery Charge Max Current" and ..
-* Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit" and the "Battery Discharge Max Current"
+> * Stop Charge and Discharge: The charger/discharger part of the Solax device is inactive. Afaik, this does not mean that the PV subsystem stops delivering energy to the home load and grid.
+> * Force Charge: the batteries will be charged from the grid (and solar?), but limited by the "Battery Charge Max Current" and ..
+> * Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit" and the "Battery Discharge Max Current"
