@@ -5,6 +5,7 @@ In this mode, the home load will come from following sources in the given priori
 * Solar, for the amount of solar energy available
 * Battery, till the battery reaches the "Selfuse Discharge Min SOC" level
 * Grid, for the remaining missing power
+
 Excess solar energy will go to Battery first, till the battery reaches the nearly full level.
 Once the battery is nearly full, excess energy will go to the grid
 
