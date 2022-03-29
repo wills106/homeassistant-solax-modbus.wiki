@@ -3,7 +3,7 @@
 Work in progress, some of this information may be inaccurate
 
 ## Self Use
-For most people, this will be the most common mode of operation.
+> For most people, this will be the most common mode of operation.
 In this mode, the home load will come from following sources in the given priority:
 * Solar, for the amount of solar energy available
 * Battery, as long as the batery State Of Charge (SOC) is above the "Selfuse Discharge Min SOC" level
@@ -16,7 +16,7 @@ The power sent to the grid can be limited with the "Export Control User Limit" p
 Battery charge and discharge currents can be limited with the "Battery Charge Max Current" and "Battery Discharge Max Current" parameters.
 
 ## Feedin Priority
-In Feedin Priority mode, the home load comes from following sources in the given priority:
+> In Feedin Priority mode, the home load comes from following sources in the given priority:
 * Solar
 * Grid
 The battery will not discharge.
@@ -26,7 +26,7 @@ Excess solar energy will go to the grid. If the grid power has been limited with
 
 
 ## Manual Mode
-Manual mode has 3 sub-modes ("Manual Mode Select"):
+> Manual mode has 3 sub-modes ("Manual Mode Select"):
 * Stop Charge and Discharge: The charger/discharger part of the Solax device is inactive. Afaik, this does not mean that the PV subsystem stops delivering energy to the home load and grid.
 * Force Charge: the batteries will be charged from the grid (and solar?), but limited by the "Battery Charge Max Current" and ..
 * Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit" and the "Battery Discharge Max Current"
