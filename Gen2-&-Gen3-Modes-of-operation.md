@@ -24,7 +24,9 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 > * Both Allowed: Charges from Grid during both time slots. Handy if you have more dynamic Grid Pricing.
 
 ## Back Up Mode (Labelled Remote Mode on Gen2)
-> Prevents battery discharging. Designed for EPS use if you for example of unstable Grid connection during set periods of the day. But it's handy for saving battery capacity for expensive Grid Periods.
+> Prevents battery discharging.
+> * Designed for EPS use if you for example of unstable Grid connection during set periods of the day. 
+> * Handy for saving battery capacity for expensive Grid Periods.
 
 ## Feedin Priority (Gen 3 Only)
 > In Feedin Priority mode, the home load comes from following sources in the given priority:
