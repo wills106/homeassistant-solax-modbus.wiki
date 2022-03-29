@@ -1,4 +1,7 @@
 # Gen4 Modes of operation
+
+Work in progress, some of this information may be inaccurate
+
 ## Self Use
 For most people, this will be the most common mode of operation.
 In this mode, the home load will come from following sources in the given priority:
