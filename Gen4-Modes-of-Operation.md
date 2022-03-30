@@ -2,7 +2,7 @@
 
 WARNING: Work in progress, some of this information may be inaccurate. Use at your own risk
 
-WARNING: most of the writeable parameters are written to EEPROM of the inverter after each modification. EEPROM has a limited number of write cycles, so be careful that your automations do not modify these parameters too frequently.
+WARNING: most of the writeable parameters are written to EEPROM of the inverter after each modification. EEPROM has a limited (typically 100000) number of write cycles, so be careful that your automations do not modify these parameters too frequently.
 
 ## Self Use
 > For most people, this will be the most common mode of operation.
