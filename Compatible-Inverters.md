@@ -42,6 +42,7 @@ Known Serial Numbers
 ### Single Phase
 
 ### Three Phase
+![image](https://user-images.githubusercontent.com/11804014/160820148-64e35340-2122-4400-a76b-f14401f5cb93.png)
 
 X3-Hybrid-n.n-x
 
