@@ -1,6 +1,7 @@
 # Gen4 Modes of operation
 
 WARNING: Work in progress, some of this information may be inaccurate. Use at your own risk
+
 WARNING: most of the writeable parameters are written to EEPROM of the inverter after each modification. EEPROM has a limited number of write cycles, so be careful that your automations do not modify these parameters too frequently.
 
 ## Self Use
