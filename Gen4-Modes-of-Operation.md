@@ -1,6 +1,7 @@
 # Gen4 Modes of operation
 
-Work in progress, some of this information may be inaccurate
+WARNING: Work in progress, some of this information may be inaccurate. Use at your own risk
+WARNING: most of the writeable parameters are written to EEPROM of the inverter after each modification. EEPROM has a limited number of write cycles, so be careful that your automations do not modify these parameters too frequently.
 
 ## Self Use
 > For most people, this will be the most common mode of operation.
@@ -30,3 +31,10 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 > * Stop Charge and Discharge: The charger/discharger part of the Solax device is inactive. Afaik, this does not mean that the PV subsystem stops delivering energy to the home load, battery and grid. Afaik, only the charging from grid and discharging to grid is stopped.
 > * Force Charge: the batteries will be charged from the grid (and solar?), but limited by the "Battery Charge Max Current" and ..
 > * Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit" and the "Battery Discharge Max Current"
+
+## Back Up Mode
+> Prevents battery discharging so that a guaranteed amount of energy is available to cover power outages
+> * Designed for EPS use if you for example of unstable Grid connection during set periods of the day. 
+> * Handy for saving battery capacity for expensive Grid Periods.
+> * minimum battery level can be set with the "Backup Discharge Min SOC" parameter (range 30 - 100%)
+> * it is possible to configure a night charge up to "Backup Nightcharge Upper SOC"
