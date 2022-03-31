@@ -1,4 +1,4 @@
-# Gen4 Modes of operation
+
 
 WARNING: Work in progress, some of this information may be inaccurate. Use at your own risk
 
