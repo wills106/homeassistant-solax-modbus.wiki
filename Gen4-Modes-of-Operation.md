@@ -17,6 +17,8 @@ Once the battery is nearly full (95%), excess energy will go to the grid. Once t
 > The power sent to the grid can be limited with the "Export Control User Limit" parameter.
 Battery charge and discharge currents can be limited with the "Battery Charge Max Current" and "Battery Discharge Max Current" parameters.
 
+> Attention: The description above assumes that the charger time window is inactive, and that the discharge time window is active. If you would set the charger window to active for a certain time period, the battery may charge from grid.
+
 ## Feedin Priority
 > In Feedin Priority mode, the home load comes from following sources in the given priority:
 > * Solar
