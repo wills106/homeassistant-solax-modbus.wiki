@@ -24,6 +24,10 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 
 > The battery will not discharge. In this mode, during the charging time window, the battery may still be charged with excess solar energy (if the grid export is limited), up to the "Feedin ??? SOC" limit. During the active discharge time window, no battery charging occurs.
 
+> attention: 
+> * if the charging time window is active, the grid will load battery and power the home load. 
+> * if the discharge time window is active, battery will discharge to power the home load up to the set discharge limit
+
 > Excess solar energy will go to the grid. If the grid power has been limited with the "Export Control User Limit" parameter, the remaining surplus power will go to the battery.
 
 
