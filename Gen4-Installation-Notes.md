@@ -14,7 +14,8 @@ To connect the inverter to your HA, you will need either:
 - A RS485 to USB adapter (cost 2 €) - This is a simple way, but HA may report thousands of warnings "blocking call inside the event loop"
 
 By default, the Solax X3 Gen4 serial port operates at 19200 baud. We have only tested with this speed.
-Some X1 Gen4 manuals claim that the default speed is 115200. If this is the case, you may need to adapt this if you use the USB-to-RS485 converter option.
+Some manuals claim that the default speed is 19200, but show 115200. Make sure you verify your inverter's baudrate.
+We assume that the modbus address is 1 (the default). Some people have reported that their modbus address was 4. This integration currently requires that the modbus address 1 is used.
 
 In case you can read parameters, but cannot modify them, your inverter is probably still locked. See main README file for more information on how to unlock.
 
@@ -28,7 +29,7 @@ We have tested following devices:
 
   - connects through Ethernet to your home network router/switch
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
-  - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502. Make sure the baudrate matches the baudrate of your inverter (settings > advanced settings > modbus > baud rate)
+  - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502. Make sure the baudrate matches the baudrate of your inverter (see:  settings > advanced settings > modbus > baud rate)
 ![image](https://user-images.githubusercontent.com/11804014/161312629-06e8088f-8279-4111-bc79-3edc1b65f48e.png)
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
 ![image](https://user-images.githubusercontent.com/11804014/161312831-8f571b57-84d1-45e4-80b4-08a440c6ab66.png)
