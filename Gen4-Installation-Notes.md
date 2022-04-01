@@ -15,6 +15,7 @@ To connect the inverter to your HA, you will need either:
 
 By default, the Solax X3 Gen4 serial port operates at 19200 baud. We have only tested with this speed.
 Some manuals claim that the default speed is 19200, but show 115200. Make sure you verify your inverter's baudrate.
+
 We assume that the modbus address is 1 (the default). Some people have reported that their modbus address was 4. This integration currently requires that the modbus address 1 is used.
 
 In case you can read parameters, but cannot modify them, your inverter is probably still locked. See main README file for more information on how to unlock.
