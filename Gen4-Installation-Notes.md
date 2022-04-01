@@ -28,6 +28,7 @@ We have tested following devices:
   - connects through Ethernet to your home network router/switch
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
+![image](https://user-images.githubusercontent.com/11804014/161312629-06e8088f-8279-4111-bc79-3edc1b65f48e.png)
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
   - all other paramaters can be left default
 
