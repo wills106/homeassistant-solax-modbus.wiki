@@ -30,6 +30,7 @@ We have tested following devices:
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502
 ![image](https://user-images.githubusercontent.com/11804014/161312629-06e8088f-8279-4111-bc79-3edc1b65f48e.png)
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
+![image](https://user-images.githubusercontent.com/11804014/161312831-8f571b57-84d1-45e4-80b4-08a440c6ab66.png)
   - all other paramaters can be left default
 
 > When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
