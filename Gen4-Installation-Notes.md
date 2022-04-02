@@ -25,8 +25,7 @@ Attention: This Gen4 work is based on the common protocol documentation for the 
 
 We have tested with following RS485 adapter devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
-> ![image](https://user-images.githubusercontent.com/11804014/161387019-96cd895e-9387-42c0-9038-1e34236618d2.png)
- > > >  ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
+ > > >![image](https://user-images.githubusercontent.com/11804014/161387019-96cd895e-9387-42c0-9038-1e34236618d2.png)
 > ![image](https://user-images.githubusercontent.com/11804014/160612700-35e494ee-174b-4137-83eb-7b26f9e67296.png)
 
 
