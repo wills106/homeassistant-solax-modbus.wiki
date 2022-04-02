@@ -35,7 +35,8 @@ We have tested with following RS485 adapter devices:
 ![image](https://user-images.githubusercontent.com/11804014/161312629-06e8088f-8279-4111-bc79-3edc1b65f48e.png)
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
 ![image](https://user-images.githubusercontent.com/11804014/161312831-8f571b57-84d1-45e4-80b4-08a440c6ab66.png)
-  - all other paramaters can be left default
+  - all other parameters can be left default
+  - if all is well, the PWR LED should be red, the LINK LED should initially be green and become permanently blue as soon as HA has made the connection. The ACT LED should be off most of the time but should flash blue and green briefly every 15 seconds (polling interval)
 
 > When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
 Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
