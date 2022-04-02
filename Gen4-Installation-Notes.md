@@ -20,6 +20,8 @@ We assume that the modbus address is 1 (the default). Some people have reported 
 
 In case you can read parameters, but cannot modify them, your inverter is probably still locked. See main README file for more information on how to unlock.
 
+Attention: This Gen4 work is based on the common protocol documentation for the X1 and X3 device. The documentation is not always clear which parameters do not apply to the X1 inverter, so some of the entities that appear may not have a meaning on X1. 
+
 
 We have tested following devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
