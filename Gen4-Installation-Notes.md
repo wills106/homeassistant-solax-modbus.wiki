@@ -23,7 +23,7 @@ In case you can read parameters, but cannot modify them, your inverter is probab
 Attention: This Gen4 work is based on the common protocol documentation for the X1 and X3 device. The documentation is not always clear which parameters do not apply to the X1 inverter, so some of the entities that appear may not have a meaning on X1. 
 
 
-We have tested following devices:
+We have tested with following RS485 adapter devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
 
  > > >  ![image](https://user-images.githubusercontent.com/11804014/160600595-1c9cc616-fd97-4810-90a9-0428f5499d25.png)
