@@ -47,7 +47,7 @@ serial device returning data. Please check whether the baud rate is configured p
 whether the RS485 positive and negative are connected reversely
   - this device seems to have a low power consumption (does not become warm; I did not measure the power)
 
-> When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
+When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
 Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 
 ### Multiple inverters connected to one Waveshare adapter
