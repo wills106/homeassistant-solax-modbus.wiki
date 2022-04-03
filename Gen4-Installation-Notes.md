@@ -50,6 +50,9 @@ whether the RS485 positive and negative are connected reversely
 > When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
 Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 
+### Multiple inverters connected to one Waveshare adapter
+It should be possible to connect multiple inverters to the same Waveshare adapter. The inverters must have different modbus addresses, so you need to change the modbus addresses of the inverters first. Then you need to delete your solax integration(s) and re-install one instance for each inverter. The configuration dialogue allows you to set the modbus address.
+
 ***
 
 
