@@ -6,7 +6,7 @@ This page will use affiliate links where available, any generated money will be 
 
 ![Image of Generic RS485 - USB](https://user-images.githubusercontent.com/18155231/161318880-9aade4a6-ab45-4be8-822d-404e831f42d8.png)
 
-[Amazon Link1](https://amzn.to/3qTNzsI)
+[Amazon Link1](https://amzn.to/3qTNzsI),
 [Berrybase Link1](https://www.berrybase.de/raspberry-pi/raspberry-pi-computer/usb-geraete/usb-rs485-konverter)
 
 # RS485 - Ethernet
