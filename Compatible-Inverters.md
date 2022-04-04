@@ -40,6 +40,7 @@ Known Serial Numbers
 - H3UE
 
 ## Gen4
+> The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See Gen4 installation wiki page.
 
 ### Single Phase
 
