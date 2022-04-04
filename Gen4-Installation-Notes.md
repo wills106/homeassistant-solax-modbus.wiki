@@ -65,3 +65,5 @@ It should be possible to connect multiple inverters to the same Waveshare adapte
   - this low cost model can be found in various webshops, search for USB RS485
   - chipset CH340C (similar products with FTDI FT232 chipset should also work but are more expensive)
 > When configuring the Solax Modbus Integration, tick the 'RS485 serial port' flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'. In this setup, the IP address and TCP port do not matter, use 'localhost' as IP address and leave the TCP port default 502.
+
+## Other Options: see [Compatible RS485 Adapters](Compatible-RS485-Adaptors)
