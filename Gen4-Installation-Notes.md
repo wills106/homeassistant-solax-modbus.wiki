@@ -26,7 +26,8 @@ Attention: This Gen4 work is based on the common protocol documentation for the 
 We have tested with following RS485 adapter devices:
 ## Option 1: Waveshare RS485 to ETH (B): (DIN rail mounted model)
 > ![image](https://user-images.githubusercontent.com/11804014/160612700-35e494ee-174b-4137-83eb-7b26f9e67296.png)
-> > > >![image](https://user-images.githubusercontent.com/11804014/162572509-5ecadc14-195b-44d2-878e-10808cf81ee1.png)
+> > > >     ![image](https://user-images.githubusercontent.com/11804014/162572603-5e991bef-bd6d-490c-bcfa-21f1fa7464cb.png)
+
 
 
   - connects through Ethernet to your home network router/switch
