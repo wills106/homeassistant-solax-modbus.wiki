@@ -38,7 +38,7 @@ We have tested with following RS485 adapter devices:
   - all other parameters can be left default
  - you can verify the config by opening the webpage of your adapter: http://<waveshare_ip_addr>. It should show something like:
 ![image](https://user-images.githubusercontent.com/11804014/162569619-0ca4dde8-503f-4966-901d-1b8a6800fb7a.png)
- - in the unlikely case you have multiple inverters connected to one adapter, you may need to modify the multi-host flag (untested). The system will increase the gap between messages, which will slow down the communication throughput. Make sure your polling interval is long enough (the act led should not light up all the time).
+ - In the unlikely case you have multiple inverters connected to one RS485 adapter, you may need to modify the multi-host flag (untested). The system will increase the gap between messages, which will slow down the communication throughput. Make sure your polling interval is long enough (the act led should not light up all the time).
 
   - if all is well, the PWR LED should be red, the LINK LED should initially be green and become permanently blue as soon as HA has made the connection. The ACT LED should be off most of the time but should flash green (send) and blue (receive) briefly every 15 seconds (the default polling interval). From the waveshare documentation:
 > 1) If the Link light is not green, the network cable is not connected properly, please check the
