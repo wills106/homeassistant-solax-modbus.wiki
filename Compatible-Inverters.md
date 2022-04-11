@@ -44,6 +44,10 @@ Known Serial Numbers
 
 ### Single Phase
 
+X1-Hybrid-n.n
+Known Serial Number
+- H450
+
 ### Three Phase
 ![image](https://user-images.githubusercontent.com/11804014/160820148-64e35340-2122-4400-a76b-f14401f5cb93.png)
 
