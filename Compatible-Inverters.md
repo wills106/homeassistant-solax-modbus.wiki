@@ -59,4 +59,11 @@ Known Serial Numbers
 X1-AC-n.n
 
 Known Serial Numbers
-- XAC36
+- XAC36 (3.6kW version)
+
+### Three Phase
+
+X3-Fit-nn.nx
+
+Known Serial Numbers
+- F3E10 (10kW version, assuming 8kWh will either be F3E08 or possibly just F3E8.)
