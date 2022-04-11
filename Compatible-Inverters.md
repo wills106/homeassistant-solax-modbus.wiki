@@ -18,6 +18,8 @@ Known Serials
 
 ### Three Phase
 
+?
+
 ## Gen3
 
 ### Single Phase
@@ -32,12 +34,21 @@ Known Serial Numbers
 
 ### Three Phase
 
+#### Hybrid
+
 X3-Hybrid-nn-x-x
 
 X3-Hybrid-n.n-x-x
 
 Known Serial Numbers
 - H3UE
+
+#### RetroFit
+
+X3-Fit-nn.nx
+
+Known Serial Numbers
+- F3E10 (10kW version, assuming 8kWh will either be F3E08 or possibly just F3E8.)
 
 ## Gen4
 > The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
@@ -68,7 +79,4 @@ Known Serial Numbers
 
 ### Three Phase
 
-X3-Fit-nn.nx
-
-Known Serial Numbers
-- F3E10 (10kW version, assuming 8kWh will either be F3E08 or possibly just F3E8.)
+?
