@@ -44,7 +44,8 @@ Known Serial Numbers
 
 ### Single Phase
 
-X1-Hybrid-n.n
+X1-Hybrid-n.n-x
+
 Known Serial Number
 - H450
 
