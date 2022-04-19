@@ -1,4 +1,4 @@
-This page does not use affiliate links please only use these links as a guide. Shop around for the best prices!
+This page does not use affiliate links, please only use these links as a guide. Shop around for the best prices!
 
 # RS485 - USB
 
