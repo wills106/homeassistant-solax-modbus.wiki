@@ -68,11 +68,13 @@ X3-Hybrid-n.n-x
 Known Serial Numbers
 - H34T
 
-## Untested
+## Untested or in Early Development Phase
 
 ### Single Phase
 
 X1-AC-n.n
+
+![image](https://user-images.githubusercontent.com/11804014/164073702-60db63d1-93a6-49f7-85cd-bb14f1d5a953.png)
 
 Known Serial Numbers
 - XAC36 (3.6kW version)
