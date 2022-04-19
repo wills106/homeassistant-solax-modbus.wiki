@@ -1,4 +1,4 @@
-This page will use affiliate links where available, any generated money will be used on Home Automation Hardware either for this repository or my other one https://github.com/wills106/homeassistant-config
+This page does not use affiliate links please only use these links as a guide. Shop around for the best prices!
 
 # RS485 - USB
 
@@ -6,7 +6,7 @@ This page will use affiliate links where available, any generated money will be 
 
 ![Image of Generic RS485 - USB](https://user-images.githubusercontent.com/18155231/161318880-9aade4a6-ab45-4be8-822d-404e831f42d8.png)
 
-[Amazon Link1](https://amzn.to/3qTNzsI),
+[Amazon UK Link1](https://www.amazon.co.uk/dp/B07K3V381Z),
 [Berrybase Link1](https://www.berrybase.de/raspberry-pi/raspberry-pi-computer/usb-geraete/usb-rs485-konverter)
 
 # RS485 - Ethernet
@@ -16,13 +16,13 @@ This page will use affiliate links where available, any generated money will be 
 ![Image of Waveshare RS485 to RJ45 Ethernet DIN Rail Mount](https://user-images.githubusercontent.com/18155231/161314257-2bb50255-f1f6-44c2-889f-aea5db528306.png)
 More information on this adapter can be found under [Gen4 Installation Notes](Gen4-Installation-Notes)
 
-[Amazon Link1](https://amzn.to/3iTGcNN) , [Amazon Link2](https://amzn.to/3qUFlk2) , [Amazon Link3](https://amzn.to/3K3i5b8)
+[Amazon UK Link1](https://www.amazon.co.uk/dp/B09MQTP16W) , [Amazon UK Link2](https://www.amazon.co.uk/dp/B09LQMH2S1) , [Amazon UK Link3](https://www.amazon.co.uk/dp/B09QMNWYLQ)
 
 ## ZLAN5843A 8-port RS232/485 serial port to Ethernet
 
 ![Image of ZLAN5843A](https://user-images.githubusercontent.com/18155231/161318289-7582aea1-2fc1-49f8-90a1-c2e7d34de50e.png)
 
-[AliExpress non affiliate Link](https://www.aliexpress.com/item/32888961582.html)
+[AliExpress](https://www.aliexpress.com/item/32888961582.html)
 
 # Untested but should work according to the specs...
 
@@ -30,7 +30,7 @@ More information on this adapter can be found under [Gen4 Installation Notes](Ge
 
 ![Image of Usr-Tcp232-410S RS232 / RS485 Serial to Ethernet Adapter](https://user-images.githubusercontent.com/18155231/161313612-ebab3228-8bcd-4d41-9045-36c7bb258900.png)
 
-[Amazon Link 1](https://amzn.to/3tZfGc4)
+[Amazon UK Link 1](https://www.amazon.co.uk/dp/B07C1TC165)
 
 ## Should work but potentially more hassle...
 
@@ -40,7 +40,7 @@ More information on this adapter can be found under [Gen4 Installation Notes](Ge
 
 As this Model appears to only gives you a Virtual Com Port it might prove difficult to pass into Home Assistant running in a VM or Home Assistant OS?
 
-[Amazon Link1](https://amzn.to/3K4DtNe)
+[Amazon UK Link1](https://www.amazon.co.uk/dp/B07BC77L8K)
 
 
 
