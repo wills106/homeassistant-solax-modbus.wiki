@@ -76,6 +76,8 @@ X1-AC-n.n
 
 ![image](https://user-images.githubusercontent.com/11804014/164073702-60db63d1-93a6-49f7-85cd-bb14f1d5a953.png)
 
+Must be connected by serial modbus. Default baudrate is 115200. We recommend the use of a TCP to RS485 converter.
+
 Known Serial Numbers
 - XAC36 (3.6kW version)
 
