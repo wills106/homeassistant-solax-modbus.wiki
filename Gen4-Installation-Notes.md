@@ -13,8 +13,8 @@ To connect the inverter to your HA, you will need either:
 - A RS485 to Ethernet adapter (cost 25 €) - This is the preferred way
 - A RS485 to USB adapter (cost 2 €) - This is a simple way, but HA may report thousands of warnings "blocking call inside the event loop"
 
-By default, the Solax X3 Gen4 serial port operates at 19200 baud. We have only tested with this speed (as we have a longer RS485 cable run). Other users have reported they could run at 115200 baud.
-Some manuals claim that the default speed is 19200, but show 115200. Make sure you verify your inverter's baudrate. 
+By default, the Solax X3 Gen4 serial port operates at 19200 baud. We have only tested with this speed (as we have a longer RS485 cable run). Other users have reported they could run at 115200 baud (using a Ethernet to RS485 adapter).
+Some manuals claim that the default speed is 19200, but show 115200. Make sure you verify your inverter's baudrate and make sure it matches the baudrate of the Ethernet to RS485 adapter. Users with a USB adapter must stay at 19200 for the time being. 
 
 We assume that the modbus address is 1 (the default). Some people have reported that their modbus address was 4. This integration currently requires that the modbus address 1 is used.
 
