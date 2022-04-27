@@ -29,9 +29,9 @@ Known Serials
 X1-Hybrid-n.n-x-x
 
 Known Serial Numbers
-- XRE3
 - H1E5
 - HUE5
+- XRE3
 
 ### Three Phase
 
