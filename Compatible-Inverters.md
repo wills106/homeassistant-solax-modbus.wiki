@@ -29,6 +29,7 @@ Known Serials
 X1-Hybrid-n.n-x-x
 
 Known Serial Numbers
+- XRE3
 - H1E5
 - HUE5
 
@@ -41,6 +42,8 @@ X3-Hybrid-nn-x-x
 X3-Hybrid-n.n-x-x
 
 Known Serial Numbers
+- H3DE
+- H3PE
 - H3UE
 
 #### RetroFit
@@ -59,6 +62,7 @@ X1-Hybrid-n.n-x
 
 Known Serial Number
 - H450
+- H475
 
 ### Three Phase
 ![image](https://user-images.githubusercontent.com/11804014/160820148-64e35340-2122-4400-a76b-f14401f5cb93.png)
@@ -81,6 +85,14 @@ X1-AC-n.n
 Known Serial Numbers
 - XAC36 (3.6kW version)
 
+X1-Mini-n.n-G3
+
+Known Serial Numbers
+- XM315
+
 ### Three Phase
 
-?
+X3 MIC
+
+Known Serial Numbers
+-MC10
