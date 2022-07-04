@@ -41,7 +41,7 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 > Manual mode has 3 sub-modes ("Manual Mode Select"):
 > * Stop Charge and Discharge: The charger/discharger part of the Solax device is inactive. Afaik, this does not mean that the PV subsystem stops delivering energy to the home load, battery and grid. Afaik, only the charging from grid and discharging to grid is stopped.
 > * Force Charge: the batteries will be charged from the grid (and solar?), but limited by the "Battery Charge Max Current" and ..
-> * Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit" and the "Battery Discharge Max Current"
+> * Force Discharge: the batteries will be discharged towards the grid, but limited by the "Export Control User Limit", the "Battery Discharge Max Current" and the inverter's limits. During force discharge, the grid may receive the sum of the PV power and the battery discharge power (minus house load). If the inverter's limits are reached, it seems like the bettery discharge current will be limited (solar energy is not limited).
 
 ## Back Up Mode
 > Prevents battery discharging so that a guaranteed amount of energy is available to cover power outages
