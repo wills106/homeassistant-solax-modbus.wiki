@@ -38,6 +38,8 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 
 ## Grid Export (Possibly Gen 3 Only)
 **Warning, untested on Gen2. Unconfirmed if all registers are present on the Gen2**
+
+Present from 0.6.0 Beta 5
 > ### Precursors
 > - Set `select.solax_export_duration` to the time period of dynamic export pricing. For example if your rate changes every 30 Minutes, set it to that.
 > - Set `number.solax_battery_minimum_capacity_grid_tied` (Gen3) to the Minimum SOC you wish to discharge to.
