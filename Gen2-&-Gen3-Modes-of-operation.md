@@ -36,6 +36,15 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 
 > Excess solar energy will go to the grid. If the grid power has been limited with the "Export Control User Limit" parameter, the remaining surplus power will go to the battery.
 
+## Grid Export (Possibly Gen 3 Only)
+**Warning, untested on Gen2. Unconfirmed if all registers are present on the Gen2**
+> ### Precursors
+> - Set `select.solax_export_duration` to the time period of dynamic export pricing. For example if your rate changes every 30 Minutes, set it to that.
+> - Set `number.solax_battery_minimum_capacity_grid_tied` (Gen3) to the Minimum SOC you wish to discharge to.
 
+> ### Operation
+> - Trigger `button.solax_grid_export`
+> - Set number.solax_grid_export_limit to desired export level. 0 to -6000
 
-
+> ### Automation Example
+> WIP
