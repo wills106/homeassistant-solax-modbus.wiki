@@ -60,4 +60,4 @@ Present from 0.6.0 Beta 5
 > - Set `select.solax_export_duration` to default. Reverts back to normal operation after 4 seconds.
 
 > ### Automation Example
-> WIP
+> [Gen2 & Gen3 Export Example](https://github.com/wills106/homeassistant-solax-modbus/discussions/110)
