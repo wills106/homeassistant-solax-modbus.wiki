@@ -40,7 +40,19 @@ Battery charge and discharge currents can be limited with the "Battery Charge Ma
 
 **Warning, forced discharging may or may not increase the wear on your Inverter / Battery Setup. Use at own risk**
 
-> **WIP**
+Present from 0.6.0 Beta 7a
+> ### Precursors
+> Note, if you use "Back Up Mode" to prevent Battery discharge, remember to set `number.solax_grid_export_limit` back to zero
+> - Set `number.solax_grid_export_limit` to desired export level. 0 to -5000
+
+> ### Start Discharge
+> - Set `select.solax_charger_use_mode` to "Back Up Mode"
+
+> ### Stop Discharge
+> - Set `select.solax_charger_use_mode` to "Self Use Mode" or Mode normally kept in.
+
+> ### Automation Example
+> [Gen2 & Gen3 Export Example](https://github.com/wills106/homeassistant-solax-modbus/discussions/110)
 
 ## Grid Export (Gen 3 Only)
 
