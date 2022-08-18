@@ -53,7 +53,7 @@ Present from 0.6.0 Beta 5
 
 > ### Operation
 > - Trigger `button.solax_grid_export`
-> - Set number.solax_grid_export_limit to desired export level. 0 to -6000
+> - Set `number.solax_grid_export_limit` to desired export level. 0 to -6000
 > - After time set in `select.solax_export_duration` the Inverter will return to normal mode of Operation, unless you trigger `button.solax_grid_export` again.
 
 > ### Cancel Grid Export
