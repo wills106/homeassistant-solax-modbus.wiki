@@ -9,11 +9,15 @@
 SK-TL (External BMS)
 
 Known Serials
+- L31E
+- L37E
 - L50E
 
 SK-SU (Built in BMS)
 
 Known Serials
+- U31E
+- U37E
 - U50E
 
 ### Three Phase
@@ -24,14 +28,31 @@ Known Serials
 
 ### Single Phase
 
+#### Battery Only
+
+X1-AC-n.n
+
+![image](https://user-images.githubusercontent.com/11804014/164073702-60db63d1-93a6-49f7-85cd-bb14f1d5a953.png)
+
+> Must be connected by serial Modbus.
+
+Known Serial Numbers
+- XAC36 (3.6kW version)
+
+#### Hybrid
+
 ![image](https://user-images.githubusercontent.com/18155231/160693214-5b61caa1-2ffc-4fd4-a9f3-9db1c45c29dc.png)
 
 X1-Hybrid-n.n-x-x
 
 Known Serial Numbers
-- H1E5
-- HUE5
-- XRE3
+- H1E
+- HUE
+- XRE
+
+#### PV Only
+
+xxx
 
 ### Three Phase
 
@@ -50,8 +71,11 @@ Known Serial Numbers
 
 X3-Fit-nn.nx
 
+> Must be connected by serial Modbus.
+
 Known Serial Numbers
-- F3E10 (10kW version, assuming 8kWh will either be F3E08 or possibly just F3E8.)
+- F3D
+- F3E
 
 ## Gen4
 > The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
@@ -60,8 +84,12 @@ Known Serial Numbers
 
 X1-Hybrid-n.n-x
 
+> Must be connected by serial Modbus.
+
 Known Serial Number
+- H43
 - H450
+- H460
 - H475
 
 ### Three Phase
@@ -69,30 +97,32 @@ Known Serial Number
 
 X3-Hybrid-n.n-x
 
+> Must be connected by serial Modbus.
+
 Known Serial Numbers
+- H34A
+- H34B
 - H34T
 
-## Untested or in Early Development Phase
-
-### Single Phase
-
-X1-AC-n.n
-
-![image](https://user-images.githubusercontent.com/11804014/164073702-60db63d1-93a6-49f7-85cd-bb14f1d5a953.png)
-
-> Must be connected by serial modbus. Default baudrate is 115200. We recommend the use of a TCP to RS485 converter.
-
-Known Serial Numbers
-- XAC36 (3.6kW version)
-
-X1-Mini-n.n-G3
-
-Known Serial Numbers
-- XM315
+## Other SolaX Inverters
 
 ### Three Phase
 
 X3 MIC
 
+> Must be connected by serial Modbus.
+
 Known Serial Numbers
--MC10
+- MC10
+- MC20
+- MP15
+- MU80
+
+## Untested or in Early Development Phase
+
+### Single Phase
+
+X1-Mini-n.n-G3
+
+Known Serial Numbers
+- XM315
