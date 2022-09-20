@@ -1,6 +1,9 @@
-The Gen4 inverters do not have a fixed Ethernet or Wifi interface. 
+### Only the Gen2 & Gen3 Hybrids have built in Ethernet.
+- (The Qcells Q.VOLT HYB-G3-3P is a SolaX Gen4 despite the G3 naming)
+
+All other inverters do not have a fixed Ethernet or WiFi interface. 
 A pocketLAN or pocketWiFi adapter can be used to connect the inverter to the cloud.
-The inverter however does not provide the Modbus protocol on its pocket LAN or wifi interface. 
+The inverter however does not provide the Modbus protocol on its pocket LAN or WiFi interface. 
 Modbus communication must be done through the serial RS485 COM port.
 
 This port is marked COM on the inverter, some user manuals by mistake claim that this is an Ethernet port.
@@ -13,14 +16,14 @@ To connect the inverter to your HA, you will need either:
 - A RS485 to Ethernet adapter (cost 25 €) - This is the preferred way
 - A RS485 to USB adapter (cost 2 €) - This is a simple way, but HA may report thousands of warnings "blocking call inside the event loop"
 
-By default, the Solax X3 Gen4 serial port operates at 19200 baud. We have only tested with this speed (as we have a longer RS485 cable run). Other users have reported they could run at 115200 baud (using a Ethernet to RS485 adapter).
-Some manuals claim that the default speed is 19200, but show 115200. Make sure you verify your inverter's baudrate and make sure it matches the baudrate of the Ethernet to RS485 adapter. Users with a USB adapter must stay at 19200 for the time being. 
+Make sure you verify your inverter's baud rate with the [Wiki Page](https://github.com/wills106/homeassistant-solax-modbus/wiki/Serial-Baud-Rates) and make sure it matches the baud rate of the Ethernet to RS485 adapter
+You can confirm the baud rate on the LCD screen on the front of your Inverter, within the Menu's.
 
-We assume that the modbus address is 1 (the default). Some people have reported that their modbus address was 4. This integration currently requires that the modbus address 1 is used.
+The Modbus address be default is 1. Some people have reported that their Modbus address was 4.
 
 In case you can read parameters, but cannot modify them, your inverter is probably still locked. See main README file for more information on how to unlock.
 
-Attention: This Gen4 work is based on the common protocol documentation for the X1 and X3 device. The documentation is not always clear which parameters do not apply to the X1 inverter, so some of the entities that appear may not have a meaning on X1. 
+Attention: This work is based on the common protocol documentation for the X1 and X3 device. The documentation is not always clear which parameters do not apply to the X1 inverter, so some of the entities that appear may not have a meaning on X1. 
 
 
 We have tested with following RS485 adapter devices:
@@ -52,11 +55,11 @@ serial device returning data. Please check whether the baud rate is configured p
 whether the RS485 positive and negative are connected reversely
   - this device seems to have a low power consumption (does not become warm; I did not measure the power)
 
-When configuring the Solax Modbus integration, specify the network IP address of the Waveshare device, not the address of the solax.
+When configuring the SolaX Modbus integration, specify the network IP address of the Waveshare device, not the address of the SolaX.
 Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 
 ### Multiple inverters connected to one Waveshare adapter
-It should be possible to connect multiple inverters to the same Waveshare adapter. The inverters must have different modbus addresses, so you need to change the modbus addresses of the inverters first. Then you need to delete your solax integration(s) and re-install one instance for each inverter. The configuration dialogue allows you to set the modbus address.
+It should be possible to connect multiple inverters to the same Waveshare adapter. The inverters must have different Modbus addresses, so you need to change the Modbus addresses of the inverters first. Then you need to delete your SolaX integration(s) and re-install one instance for each inverter. The configuration dialogue allows you to set the Modbus address.
 
 ***
 
@@ -69,6 +72,6 @@ It should be possible to connect multiple inverters to the same Waveshare adapte
   - directly USB-connected to your HA system
   - this low cost model can be found in various webshops, search for USB RS485
   - chipset CH340C (similar products with FTDI FT232 chipset should also work but are more expensive)
-> When configuring the Solax Modbus Integration, tick the 'RS485 serial port' flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'. In this setup, the IP address and TCP port do not matter, use 'localhost' as IP address and leave the TCP port default 502.
+> When configuring the SolaX Modbus Integration, tick the 'RS485 serial port' flag, and specify the actual serial port name  (as seen in the output of 'ls /dev/ttyUSB*'). In case you have more than one usb device, it makes sense to use the name seen in the output of 'ls /dev/serial/by-id'. In this setup, the IP address and TCP port do not matter, use 'localhost' as IP address and leave the TCP port default 502.
 
 ## Other Options: see [Compatible RS485 Adapters](Compatible-RS485-Adaptors)
