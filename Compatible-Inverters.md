@@ -9,14 +9,14 @@
 SK-TL (External BMS)
 
 Known Serials
-- L31E
+- L30E
 - L37E
 - L50E
 
 SK-SU (Built in BMS)
 
 Known Serials
-- U31E
+- U30E
 - U37E
 - U50E
 
@@ -122,7 +122,8 @@ Known Serial Numbers
 
 ### Single Phase
 
-X1-Mini-n.n-G3
+X1-Mini-n.n-G3 / X1-Boost
 
 Known Serial Numbers
-- XM315
+- XB3
+- XM3
