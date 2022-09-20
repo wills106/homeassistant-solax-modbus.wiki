@@ -28,7 +28,7 @@ Known Serials
 
 ### Single Phase
 
-#### Battery Only
+#### AC / RetroFit
 
 X1-AC-n.n
 
@@ -56,6 +56,16 @@ xxx
 
 ### Three Phase
 
+#### AC / RetroFit
+
+X3-Fit-nn.nx
+
+> Must be connected by serial Modbus.
+
+Known Serial Numbers
+- F3D
+- F3E
+
 #### Hybrid
 
 X3-Hybrid-nn-x-x
@@ -66,16 +76,6 @@ Known Serial Numbers
 - H3DE
 - H3PE
 - H3UE
-
-#### RetroFit
-
-X3-Fit-nn.nx
-
-> Must be connected by serial Modbus.
-
-Known Serial Numbers
-- F3D
-- F3E
 
 ## Gen4
 > The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
