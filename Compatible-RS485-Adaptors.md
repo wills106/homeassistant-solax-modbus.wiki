@@ -14,7 +14,7 @@ This page does not use affiliate links, please only use these links as a guide. 
 ## Waveshare RS485 to RJ45 Ethernet DIN Rail Mount
 
 ![Image of Waveshare RS485 to RJ45 Ethernet DIN Rail Mount](https://user-images.githubusercontent.com/18155231/161314257-2bb50255-f1f6-44c2-889f-aea5db528306.png)
-More information on this adapter can be found under [Gen4 Installation Notes](Gen4-Installation-Notes)
+More information on this adapter can be found under [Installation Notes](Installation-Notes)
 
 [Amazon UK Link1](https://www.amazon.co.uk/dp/B09MQTP16W) , [Amazon UK Link2](https://www.amazon.co.uk/dp/B09LQMH2S1) , [Amazon UK Link3](https://www.amazon.co.uk/dp/B09QMNWYLQ)
 
