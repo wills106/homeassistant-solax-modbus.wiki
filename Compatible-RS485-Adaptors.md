@@ -11,6 +11,8 @@ This page does not use affiliate links, please only use these links as a guide. 
 
 # RS485 - Ethernet
 
+Whatever adapter you buy, make sure it supports modbus transmission. Transparent adapters that do not look into the modbus protocol cannot send the packages to the correct modbus slave.
+
 ## Waveshare RS485 to RJ45 Ethernet DIN Rail Mount
 
 ![Image of Waveshare RS485 to RJ45 Ethernet DIN Rail Mount](https://user-images.githubusercontent.com/18155231/161314257-2bb50255-f1f6-44c2-889f-aea5db528306.png)
