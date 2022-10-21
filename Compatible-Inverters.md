@@ -1,6 +1,17 @@
 # List of Known Working Inverters
 
-## Gen2
+## Sofar Solar
+
+### Three Phase
+
+![Image of SP1ES](https://user-images.githubusercontent.com/18155231/197251406-e9ccb74c-3022-4331-8e23-6be2cbc9e7be.png)
+
+Sofar Solar HYDxxKTL
+
+Known Serial Number
+- SP1ES
+
+## SolaX Gen2
 
 ### Single Phase
 
@@ -24,7 +35,7 @@ Known Serials
 
 ?
 
-## Gen3
+## SolaX Gen3
 
 ### Single Phase
 
@@ -77,7 +88,7 @@ Known Serial Numbers
 - H3PE
 - H3UE
 
-## Gen4
+## SolaX Gen4 (Qcells Q.VOLT HYB-G3)
 > The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
 
 ### Single Phase
@@ -122,8 +133,20 @@ Known Serial Numbers
 
 ### Single Phase
 
-X1-Mini-n.n-G3 / X1-Boost
+Sofar Solar
+
+Known Serial Numbers
+- ???
+
+SolaX X1-Mini-n.n-G3 / X1-Boost
 
 Known Serial Numbers
 - XB3
 - XM3
+
+### Three Phase
+
+Sofar Solar
+
+Known Serial Number
+- ???
