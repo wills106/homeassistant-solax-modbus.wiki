@@ -7,6 +7,7 @@
 ![Image of SP1ES](https://user-images.githubusercontent.com/18155231/197251406-e9ccb74c-3022-4331-8e23-6be2cbc9e7be.png)
 
 Sofar Solar HYDxxKTL
+- Use plugin_sofar
 
 Known Serial Number
 - SP1ES
@@ -147,6 +148,7 @@ Known Serial Numbers
 ### Three Phase
 
 Sofar Solar
+Try plugin_sofar & plugin_sofar_old
 
 Known Serial Number
 - ???
