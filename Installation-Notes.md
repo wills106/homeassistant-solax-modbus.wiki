@@ -1,4 +1,4 @@
-**Only the Gen2 & Gen3 Hybrids have built in Ethernet.**
+**Only the SolaX Gen2 & SolaX Gen3 Hybrids have built in Ethernet.**
 - **(The Qcells Q.VOLT HYB-G3-3P is a SolaX Gen4 despite the G3 naming)**
 
 All other inverters do not have a fixed Ethernet or WiFi interface. 
