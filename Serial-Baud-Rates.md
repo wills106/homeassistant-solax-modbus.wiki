@@ -1,11 +1,16 @@
-X3 MIC / MIC Pro:
+### Sofar Solar
+
+Default is meant to be 9600. Some support upto 57600 or 115200
+Check the LCD to ensure the Inverter is matched to the RS485 device.
+
+### SolaX X3 MIC / MIC Pro:
 
 9600 **Do not set polling below 5s**
 
-Gen3 - Inverters missing built in Ethernet:
+### SolaX Gen3 - Inverters missing built in Ethernet:
 
 115200
 
-Gen4:
+### SolaX Gen4:
 
 19200
