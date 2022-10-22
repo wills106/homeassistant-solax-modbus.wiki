@@ -38,6 +38,7 @@ We have tested with following RS485 adapter devices:
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502. Make sure the baudrate matches the baudrate of your inverter (see:  settings > advanced settings > modbus > baud rate)
 ![image](https://user-images.githubusercontent.com/11804014/162570111-adb222a5-0b44-4eac-bcab-d3a83375af34.png)
   - in "more advanced settings", set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
+  - on Sofar Solar Inverter's Modbus Gateway Type might need setting to "Auto query storage type"
 ![image](https://user-images.githubusercontent.com/11804014/161312831-8f571b57-84d1-45e4-80b4-08a440c6ab66.png)
   - all other parameters can be left default
  - you can verify the config by opening the webpage of your adapter: http://<waveshare_ip_addr>. It should show something like:
