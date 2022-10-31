@@ -1,5 +1,15 @@
 # List of Known Working Inverters
 
+## Ginlong Solis
+
+### Single Phase
+
+WIP
+
+### Three Phase
+
+WIP
+
 ## Sofar Solar
 
 ### Three Phase
@@ -123,6 +133,7 @@ Known Serial Numbers
 X3 MIC
 
 > Must be connected by serial Modbus.
+> Don't poll below 5s, don't perform initial connection while Inverter asleep!
 
 Known Serial Numbers
 - MC10
@@ -134,12 +145,21 @@ Known Serial Numbers
 
 ### Single Phase
 
-Sofar Solar
+#### Ginlong Solis
+
+Known Serial Numbers
+- 303105 Hybrid Gen5 3kW (Not confirmed)
+- 363105 Hybrid Gen5 3.6kW (Not confirmed)
+- 463105 Hybrid Gen5 4.6kW (Not confirmed)
+- 503105 Hybrid Gen5 5kW (Not confirmed)
+- 603105 Hybrid Gen5 6kW (Not confirmed)
+
+#### Sofar Solar
 
 Known Serial Numbers
 - ???
 
-SolaX X1-Mini-n.n-G3 / X1-Boost
+#### SolaX X1-Mini-n.n-G3 / X1-Boost
 
 Known Serial Numbers
 - XB3
@@ -147,7 +167,12 @@ Known Serial Numbers
 
 ### Three Phase
 
-Sofar Solar
+#### Ginlong Solis
+
+Known Serial Numbers
+- ???
+
+#### Sofar Solar
 Try plugin_sofar & plugin_sofar_old
 
 Known Serial Number
