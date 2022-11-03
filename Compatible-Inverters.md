@@ -152,7 +152,7 @@ Known Serial Numbers
 - 363105 Hybrid Gen5 3.6kW (Not confirmed)
 - 463105 Hybrid Gen5 4.6kW (Not confirmed)
 - 503105 Hybrid Gen5 5kW (Not confirmed)
-- 603105 Hybrid Gen5 6kW (Not confirmed)
+- 603105 Hybrid Gen5 6kW
 
 #### Sofar Solar
 
