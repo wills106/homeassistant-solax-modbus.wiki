@@ -1,4 +1,5 @@
 ## Home Assistant "Energy Dashboard"
+Energy Dashboard isn't actually live. It lags behind by an hour.
 
 ![image](https://user-images.githubusercontent.com/18155231/200118632-2b07a0f5-83ee-49b6-8093-87966a71d11c.png)
 
@@ -14,6 +15,7 @@ Energy going to the battery (kWh) - sensor.solax_battery_input_energy_today
 Energy coming out of the battery (kWh) - sensor.solax_battery_output_energy_today
 
 ## [Power Distribution Card](https://github.com/JonahKr/power-distribution-card)
+Real Time Visualisation of Energy flows
 
 ![image](https://user-images.githubusercontent.com/18155231/200119158-e923f152-3236-4436-ac00-536d69a9952c.png)
 
