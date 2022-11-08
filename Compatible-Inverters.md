@@ -4,11 +4,19 @@
 
 ### Single Phase
 
-WIP
+RHI-nK-48ES-5G (lowercase n indicates Inverter size, ie 6kW)
+- Use plugin_solis
+
+Known Serials
+- 6031
 
 ### Three Phase
 
-WIP
+RHI-3PnK-HVES-5G (lowercase n indicates Inverter size, ie 10kW)
+- Use plugin_solis
+
+Known Serials
+- 110CA
 
 ## Sofar Solar
 
@@ -19,7 +27,7 @@ WIP
 Sofar Solar HYDxxKTL
 - Use plugin_sofar
 
-Known Serial Number
+Known Serials
 - SP1ES
 
 ## SolaX Gen2
