@@ -9,6 +9,7 @@ RHI-nK-48ES-5G (lowercase n indicates Inverter size, ie 6kW)
 
 Known Serials
 - 6031
+- 1031
 
 ### Three Phase
 
