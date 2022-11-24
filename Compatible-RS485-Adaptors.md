@@ -46,10 +46,16 @@ As this Model appears to only gives you a Virtual Com Port it might prove diffic
 
 # Non Working / Troublesome RS485 Adaptors
 
-[Waveshare RS485 to WIFI/ETH](https://www.waveshare.com/wiki/RS485_TO_WIFI/ETH)
+### [Waveshare RS485 to WIFI/ETH](https://www.waveshare.com/wiki/RS485_TO_WIFI/ETH)
 
 This RS485 adaptor is very problematic:
-There seems to be delayed communications,
-Struggles to read more than 7 registers at a time,
-Modbus Error: [Input/Output] Unable to decode request,
-No ability to set "Auto query storage type" for Sofar Inverters.
+- There seems to be delayed communications,
+- Struggles to read more than 7 registers at a time,
+- Modbus Error: [Input/Output] Unable to decode request,
+- No ability to set "Auto query storage type" for Sofar Inverters.
+
+### [Waveshare RS485 to ETH](https://www.waveshare.com/wiki/RS485_TO_ETH)
+**Not to be confused with the DIN Rail mounted Waveshare RS485 TO ETH (B) mentioned above.**
+- This adaptor does not support "Modbus Transmission" it is a passive device.
+- You can't submit requests to the Inverter.
+- It does not work!
