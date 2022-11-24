@@ -34,7 +34,7 @@ More information on this adapter can be found under [Installation Notes](Install
 
 [Amazon UK Link 1](https://www.amazon.co.uk/dp/B07C1TC165)
 
-## Should work but potentially more hassle...
+## Might work but potentially more hassle...
 
 ### USR-TCP232-304 only supports a Virtual Com Port?
 
