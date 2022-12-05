@@ -37,7 +37,8 @@ We have tested with following RS485 adapter devices:
   - use the "vircom" tool (Windows) to set the IP address matching your lan (or to let the device use DHCP, it does not use DHCP by default)
   - configure it to use "Modbus TCP to RTU", make sure the work mode is "TCP Server" and the server listens to port 502. Make sure the baudrate matches the baudrate of your inverter (see:  settings > advanced settings > modbus > baud rate)
 ![image](https://user-images.githubusercontent.com/11804014/162570111-adb222a5-0b44-4eac-bcab-d3a83375af34.png)
-  - in "more advanced settings",
+
+  - In "More Advanced Aettings...",
     - **SolaX** set Modbus Gateway Type to "Simple Modbus to TCP/IP mode"
     - **Sofar Solar** set Modbus Gateway Type to "Auto query storage type"
 
