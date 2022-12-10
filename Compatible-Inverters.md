@@ -21,15 +21,37 @@ Known Serials
 
 ## Sofar Solar
 
+### Single Phase
+
+#### Hybrid
+
+HYDxxxxES
+- Use plugin_sofar_old
+
+Known Serials
+- ZE1E
+- ZM1E
+
 ### Three Phase
+
+#### Hybrid
 
 ![Image of SP1ES](https://user-images.githubusercontent.com/18155231/197251406-e9ccb74c-3022-4331-8e23-6be2cbc9e7be.png)
 
-Sofar Solar HYDxxKTL
+HYDxxKTL
 - Use plugin_sofar
 
 Known Serials
-- SP1ES
+- SP1
+- SP2
+
+#### PV Only
+
+4.4 KTLX-G3
+- Use plugin_sofar
+
+Known Serials
+- SS2E
 
 ## SolaX Gen2
 
@@ -78,6 +100,7 @@ X1-Hybrid-n.n-x-x
 
 Known Serial Numbers
 - H1E
+- HCC
 - HUE
 - XRE
 
@@ -135,6 +158,13 @@ Known Serial Numbers
 - H34B
 - H34T
 
+X3-RetroFit
+
+> Must be connected by serial Modbus.
+
+Known Serial Numbers
+- PRI
+
 ## Other SolaX Inverters
 
 ### Three Phase
@@ -155,15 +185,13 @@ Known Serial Numbers
 ### Single Phase
 
 #### Ginlong Solis
+Try plugin_solis & plugin_solis_old
 
 Known Serial Numbers
-- 303105 Hybrid Gen5 3kW (Not confirmed)
-- 363105 Hybrid Gen5 3.6kW (Not confirmed)
-- 463105 Hybrid Gen5 4.6kW (Not confirmed)
-- 503105 Hybrid Gen5 5kW (Not confirmed)
-- 603105 Hybrid Gen5 6kW
+- ???
 
 #### Sofar Solar
+Try plugin_sofar & plugin_sofar_old
 
 Known Serial Numbers
 - ???
@@ -177,6 +205,7 @@ Known Serial Numbers
 ### Three Phase
 
 #### Ginlong Solis
+Try plugin_solis & plugin_solis_old
 
 Known Serial Numbers
 - ???
