@@ -17,6 +17,12 @@ Whatever adapter you buy, make sure it supports modbus transmission. Transparent
 
 Older version of the USR-N510 with DB9 connector supporting RS232/RS485/RS422
 
+## [USR-W610 RS232/RS485 to Wifi & Ethernet](https://www.pusr.com/products/rs232/rs485-to-wifi-converters-usr-w610.html)
+
+Only ethernet mode tested so far.
+
+[Amazon UK Link1](https://www.amazon.co.uk/dp/B07DNWM62H)
+
 ## [Waveshare RS485 to RJ45 Ethernet DIN Rail Mount - RS485 TO ETH (B) / RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B))
 
 ![Image of Waveshare RS485 to RJ45 Ethernet DIN Rail Mount](https://user-images.githubusercontent.com/18155231/161314257-2bb50255-f1f6-44c2-889f-aea5db528306.png)
