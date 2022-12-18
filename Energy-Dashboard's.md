@@ -57,7 +57,7 @@ entities:
     unit_of_display: W
     icon: mdi:solar-power
     producer: true
-    entity: sensor.solax_pv_total_power
+    entity: sensor.solax_pv_power_total
     preset: solar
     threshold: ''
     icon_color:
