@@ -24,7 +24,7 @@ The integration hides this complexity and implements one button.
    Either `"Set"` or `"Update"`. Only "Set" has been tested
 
 * `remotecontrol_active_power`:
-  The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). A negative value will cause batteries to dischargen, a positive value will make the batteries charge.
+  The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). A negative value will cause batteries to discharge, a positive value will make the batteries charge.
 
 * `remotecontrol_reactive_power`:
   Only tested with a zero value. Similar to remote_control_active power
