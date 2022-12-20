@@ -15,7 +15,7 @@ The integration hides this complexity and implements one button.
 
 ### Main trigger button
 * `remotecontrol_trigger` : 
-   button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of parameter temporary registers:
+   button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of non-persistent parameter registers:
 
 ### Parameter entities
 * `remotecontrol_power_control`: either `"Disabled"` or `"Enable Power Control"`. Future values `"Enable Quantity Control"` and `"Enable SOC Target Control"` are not implemented yet
