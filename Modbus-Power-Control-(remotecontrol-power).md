@@ -39,6 +39,21 @@ The integration hides this complexity and implements one button.
 
 
 
+### Related read-only sensors:
+The state of the modbus power control can be monitored by examining following sensors:
+- modbus_power_control
+- target_finish_flag
+- active_power_target
+- reactive_power_target
+- active_power_real
+- reactive_power_real
+- active_power_upper
+- active_power_lower
+- reactive_power_upper
+- reactive_power_lower
+
+
+
 
 # Solax Gen3 approach
 To be documented 
