@@ -6,7 +6,7 @@ This feature makes it possible to control the 'activepower' directly.
 Without PV, Activepower seems to be the amount of power extracted or injected from/into the battery.
 So without PV, it is close to
 
-- (measured_power (grid) + house_load)
+- minus (measured_power (grid) + house_load)
 
 Active power is positive for charge and negative for discharge
 
