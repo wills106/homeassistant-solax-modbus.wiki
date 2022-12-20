@@ -1,0 +1,47 @@
+# Modbus Power Control (remotecontrol power)
+
+In development - use on own risk.
+Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
+This feature makes it possible to control the 'activepower' directly.
+Without PV, Activepower seems to be the amount of power extracted or injected from/into the battery.
+So without PV, it is close to
+
+`measured grid power - the battery charge power.`
+
+Active power is positive for charge and negative for discharge
+
+## Solax Gen4 approach
+The Solax Gen4 inverters use a modbus write_multiple_registers command.
+On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
+The integration hides this complexity and implements one button.
+
+### Main trigger button
+* `remotecontrol_trigger` : 
+   button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of parameter temporary registers:
+
+### Parameter entities
+* `remotecontrol_power_control`: either `"Disabled"` or `"Enable Power Control"`. Future values `"Enable Quantity Control"` and `"Enable SOC Target Control"` are not implemented yet
+
+* `remotecontrol_set_type`:
+   Either `"Set"` or `"Update"`. Only "Set" has been tested
+
+* `remotecontrol_active_power`:
+  The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). A negative value will cause batteries to dischargen, a positive value will make the batteries charge.
+
+* `remotecontrol_reactive_power`:
+  Only tested with a zero value. Similar to remote_control_active power
+
+* `remotecontrol_duration`:
+  The length of the time slot during which the `remotecontrol_trigger` action will work. This is expressed in seconds with a default of 20 seconds. Longer periods can be specified, but we recommend to consider the autorepeat function that will automatically retrigger the remote_control button after each polling cycle for longer period (remotecontrol_autorepeat_duration)
+
+
+### Autorepeat function:
+* `remotecontrol_aurorepeat_duration`:
+ If zero, there will be no autorepeat. A non-zero value determines the time period over which the last remotecontrol_trigger command will be autorepeated. During each polling cycle, the values will be recomputed (currently no recomputation formula is implemented)
+
+
+
+
+# Solax Gen3 approach
+To be documented 
+
