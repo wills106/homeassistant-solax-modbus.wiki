@@ -1,6 +1,4 @@
-# Modbus Power Control (remotecontrol power)
-
-In development - use on own risk.
+## In development - for advanced users - use at on own risk.
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
 Without PV, Activepower seems to be the amount of power extracted or injected from/into the battery.
