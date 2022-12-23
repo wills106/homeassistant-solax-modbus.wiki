@@ -18,13 +18,13 @@ The integration hides this complexity and implements one button.
    button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of non-persistent parameter registers:
 
 ### Parameter entities
-* `remotecontrol_power_control`: either `"Disabled"` or `"Enabled Power Control"`. Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet
+* `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"` or `"Enabled Grid Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"` is a target value computed by the integration. 
 
 * `remotecontrol_set_type`:
    Either `"Set"` or `"Update"`. Only "Set" has been tested
 
 * `remotecontrol_active_power`:
-  The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). A negative value will cause batteries to discharge, a positive value will make the batteries charge.
+  The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). A negative value will cause batteries to discharge, a positive value will make the batteries charge. When `Enabled Grid Control` is chosen, positive values mean import, negative values mean export.
 
 * `remotecontrol_reactive_power`:
   Only tested with a zero value. Similar to remote_control_active power
