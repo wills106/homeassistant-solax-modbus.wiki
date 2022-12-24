@@ -25,7 +25,7 @@ The integration hides this complexity and implements one button.
 
 * `remotecontrol_active_power`:
   The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). 
-> * When `Enabled Power Control` is chosen, the target value refers to the battery interface where a positive value will cause batteries to charge, a negative value will make the batteries discharge. 
+> * When `Enabled Power Control` is chosen, the target value refers to the battery interface where positive values will cause batteries to charge, negative values will make the batteries discharge. 
 > * When `Enabled Grid Control` is chosen, the target value refers to the grid interface where positive values mean import, negative values mean export.
 
 * `remotecontrol_reactive_power`:
