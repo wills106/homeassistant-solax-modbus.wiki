@@ -24,7 +24,7 @@ The integration hides this complexity and implements one button to trigger a sin
 * `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"` or `"Enabled Grid Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"` is a target value computed by the integration. 
 
 * `remotecontrol_set_type`:
-   Either `"Set"` or `"Update"`. Only "Set" has been tested
+   Either `"Set"` or `"Update"`. Only "Set" has been tested and seems to work for updates also.
 
 * `remotecontrol_active_power`:
   The target active power level. The current implementation will automatically limit the specified value into the range determined by the modbus registers `active_power_lower` and `active_power_upper` (readonly sensors). 
