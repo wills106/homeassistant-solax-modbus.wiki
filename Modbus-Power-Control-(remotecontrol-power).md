@@ -44,7 +44,7 @@ The integration hides this complexity and implements one button to trigger a sin
 
 Before issuing a `remotecontrol_trigger` button activation, an automation should make sure that the other remotecontrol_* parameters have the correct values. This also applies to manual interactions with the `remotecontrol_trigger` button.
 
-### Related read-only sensors:
+### Related read-only sensors
 The state of the modbus power control can be monitored by examining following sensors:
 - `modbus_power_control`
 - `target_finish_flag`
