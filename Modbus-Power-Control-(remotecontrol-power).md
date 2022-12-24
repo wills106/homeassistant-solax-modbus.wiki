@@ -11,7 +11,7 @@ Active power is positive for charge and negative for discharge
 ## Solax Gen4 approach
 The Solax Gen4 inverters use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
-The integration hides this complexity and implements one button to trigger repeated updates. The action behind this button is configurable through parameter entities.
+The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through parameter entities.
 
 > > > <img width="479" alt="image" src="https://user-images.githubusercontent.com/11804014/209435476-955def5b-10da-4072-80c7-e55e6a4fbbd4.png">
 
