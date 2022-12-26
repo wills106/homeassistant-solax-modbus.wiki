@@ -21,7 +21,7 @@ The integration hides this complexity and implements one button to trigger a sin
    button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of non-persistent parameter registers:
 
 ### Parameter entities
-* `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"` or `"Enabled Grid Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"` is a target value computed by the integration. 
+* `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"`, `"Enabled Grid Control"` or `"Enabled Battery Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"` is a target value computed by the integration. 
 
 * `remotecontrol_set_type`:
    Either `"Set"` or `"Update"`. Only "Set" has been tested and seems to work for updates also.
