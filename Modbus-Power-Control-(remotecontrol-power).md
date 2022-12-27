@@ -57,6 +57,7 @@ The state of the modbus power control can be monitored by examining following se
 - `active_power_lower`
 - `reactive_power_upper`
 - `reactive_power_lower`
+- `remotecontrol_autorepeat_remaining`
 
 
 
