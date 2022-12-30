@@ -38,6 +38,7 @@ House_load is not directly measured by the inverter, but it can be computed in 2
 
 
 
+***
 
 ***
 
@@ -96,6 +97,7 @@ The state of the modbus power control can be monitored by examining following se
 
 ***
 
+***
 
 
 ## Example simple automations
