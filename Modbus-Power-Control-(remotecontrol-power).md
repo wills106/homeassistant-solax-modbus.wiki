@@ -1,12 +1,44 @@
 ## In development - for advanced users - use at on own risk.
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
-Without PV, Activepower seems to be the amount of power extracted or injected from/into the battery.
-So without PV, it is close to
 
-- minus (measured_power (grid) + house_load)
+## Intro: active power notion
+As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
 
-Active power is positive for charge and negative for discharge
+* Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging.
+* With PV, Activepower seems to be `battery(_charge) - PV`.
+
+The total power balance can be expressed as:
+
+`battery(_charge) - PV + measured_power(_export) + house_load = 0`
+
+or 
+
+`Activepower + measured_power(_export) +  house_load` = 0
+
+or
+
+`Activepower = - measured_power(_export) - house_load`
+
+or 
+
+`Activepower = grid(_import) - house_load`
+
+
+In these formulas:
+* Battery(_charge) is positive for charge and negative for discharge
+* Measured_power(_export) is positive for grid export and negative for grid import power. Grid(_import) is the negative of this value
+* Active power is positive for charge and negative for discharge
+
+
+House_load is not directly measured by the inverter, but it can be computed in 2 ways:
+* Including inverter losses:  `house_load = PV - measured_power(_export) - battery(_charge)`
+
+* or alternatively without inverter losses: `house_load = inverter_load - measured_power(_export)`
+
+
+
+
 
 ## Solax Gen4 approach
 The Solax Gen4 inverters use a modbus write_multiple_registers command.
