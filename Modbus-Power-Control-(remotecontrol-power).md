@@ -121,7 +121,55 @@ input_number:
 
 ### Automation to force charge at very low import price
 
-TBD
+This example assumes that the current grid import price is determined by sensor 'sensor.xxx_consumption_price'
+
+```
+alias: Consumption price triggered gridcontrol charge
+description: ""
+trigger:
+  - platform: template
+    value_template: >-
+      {{states('sensor.xxx_consumption_price') <
+      states('input_number.charge_price_threshold')}}
+condition:
+  - condition: or
+    conditions:
+      - condition: state
+        entity_id: select.solax_charger_use_mode
+        state: Self Use Mode
+      - condition: state
+        entity_id: select.solax_charger_use_mode
+        state: Feedin Priority
+  - condition: numeric_state
+    entity_id: sensor.solax_battery_capacity
+    below: 95
+  - condition: numeric_state
+    entity_id: sensor.solcast_forecast_remaining_today
+    below: 12
+    enabled: false
+action:
+  - service: number.set_value
+    data:
+      value: "2500"
+    target:
+      entity_id: number.solax_remotecontrol_active_power
+  - service: select.select_option
+    data:
+      option: Enabled Grid Control
+    target:
+      entity_id: select.solax_remotecontrol_power_control
+  - service: number.set_value
+    data:
+      value: "{{states('input_number.charge_duration')}}"
+    target:
+      entity_id: number.solax_remotecontrol_autorepeat_duration
+  - service: button.press
+    data: {}
+    target:
+      entity_id: button.solax_remotecontrol_trigger
+mode: single
+
+```
 
 ### Automation to stop discharge at reasonably low import price
 
