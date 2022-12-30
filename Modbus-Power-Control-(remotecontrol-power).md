@@ -95,6 +95,9 @@ The state of the modbus power control can be monitored by examining following se
 
 ## Example simple automations
 
+Although remotecontrol can be triggered manually, it often makes sense to let an automation choose the best remotecontrol active_power mode.
+The thresholds used by these automations can be configured through input_number entities.
+
 ### Automation parameters
 These automations use a couple of input_number declarations to be declared in config/configuration.yaml:
 
