@@ -91,8 +91,22 @@ The state of the modbus power control can be monitored by examining following se
 - `reactive_power_lower`
 - `remotecontrol_autorepeat_remaining`
 
+## Example simple automations
+
+### Automation parameters
+These automations use a couple of input_number declarations to be declared in config/configuration.yaml:
+TBD
+
+### Automation to force charge at very low import price
+
+TBD
+
+### Automation to stop discharge at reasonably low import price
+
+TBD
 
 
+***
 
 # Solax Gen3 approach
 To be documented 
