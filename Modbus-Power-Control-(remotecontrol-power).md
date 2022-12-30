@@ -39,6 +39,8 @@ House_load is not directly measured by the inverter, but it can be computed in 2
 
 
 
+***
+
 
 ## Solax Gen4 approach
 The Solax Gen4 inverters use a modbus write_multiple_registers command.
@@ -121,7 +123,10 @@ input_number:
 
 ### Automation to force charge at very low import price
 
-This example assumes that the current grid import price is determined by sensor 'sensor.xxx_consumption_price'
+This example assumes that:
+* the current grid import price is determined by sensor 'sensor.xxx_consumption_price'
+* the target charge level is 2500W
+* the solcast integration is used to determine PV forecast
 
 ```
 alias: Consumption price triggered gridcontrol charge
@@ -173,7 +178,46 @@ mode: single
 
 ### Automation to stop discharge at reasonably low import price
 
-TBD
+Similar assumptions as above.
+
+```
+alias: "Low consumption price - Houseload from grid "
+description: ""
+trigger:
+  - platform: time_pattern
+    minutes: "0"
+    seconds: "15"
+condition:
+  - condition: numeric_state
+    entity_id: sensor.solax_remotecontrol_autorepeat_remaining
+    below: 3500
+  - condition: template
+    value_template: >-
+      {{states('sensor.xxx_consumption_price') <
+      states('input_number.no_discharge_price_threshold')}}
+action:
+  - service: number.set_value
+    data:
+      value: "0"
+    target:
+      entity_id: number.solax_remotecontrol_active_power
+  - service: select.select_option
+    data:
+      option: Enabled Power Control
+    target:
+      entity_id: select.solax_remotecontrol_power_control
+  - service: number.set_value
+    data:
+      value: "3600"
+    target:
+      entity_id: number.solax_remotecontrol_autorepeat_duration
+  - service: button.press
+    data: {}
+    target:
+      entity_id: button.solax_remotecontrol_trigger
+mode: single
+
+```
 
 
 ***
