@@ -102,7 +102,7 @@ The state of the modbus power control can be monitored by examining following se
 
 ## Example simple automations
 
-Remotecontrol active power control is typically used in scenarios with dynamic prices (e.g. day-ahead).
+Remotecontrol active power control is typically used in scenarios with dynamic prices that may change every hour (e.g. day-ahead-prices).
 
 Although remotecontrol can be triggered manually and autorepeated for the desired duration, it often makes sense to let an automation choose and activate the best remotecontrol active_power mode.
 The thresholds used by these automations can be configured through input_number entities.
