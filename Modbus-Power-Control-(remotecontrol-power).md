@@ -93,6 +93,11 @@ The state of the modbus power control can be monitored by examining following se
 - `reactive_power_lower`
 - `remotecontrol_autorepeat_remaining`
 
+
+***
+
+
+
 ## Example simple automations
 
 Although remotecontrol can be triggered manually, it often makes sense to let an automation choose the best remotecontrol active_power mode.
