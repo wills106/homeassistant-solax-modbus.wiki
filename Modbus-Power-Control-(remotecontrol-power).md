@@ -135,7 +135,7 @@ input_number:
 
 This example assumes that:
 * the current grid import price is determined by sensor 'sensor.xxx_consumption_price'
-* the target charge level is 2500W
+* the target charge level is fixed at 2500W in this example
 
 ```
 alias: Consumption price triggered gridcontrol charge
