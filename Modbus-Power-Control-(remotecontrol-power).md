@@ -126,7 +126,6 @@ input_number:
 This example assumes that:
 * the current grid import price is determined by sensor 'sensor.xxx_consumption_price'
 * the target charge level is 2500W
-* the solcast integration is used to determine PV forecast
 
 ```
 alias: Consumption price triggered gridcontrol charge
@@ -148,10 +147,6 @@ condition:
   - condition: numeric_state
     entity_id: sensor.solax_battery_capacity
     below: 95
-  - condition: numeric_state
-    entity_id: sensor.solcast_forecast_remaining_today
-    below: 12
-    enabled: false
 action:
   - service: number.set_value
     data:
