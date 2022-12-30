@@ -95,7 +95,29 @@ The state of the modbus power control can be monitored by examining following se
 
 ### Automation parameters
 These automations use a couple of input_number declarations to be declared in config/configuration.yaml:
-TBD
+
+```
+input_number:
+  no_discharge_price_threshold:
+    name: No discharge price threshold
+    unit_of_measurement: €
+    min: 0
+    max: 0.50
+    step: 0.001
+  charge_price_threshold :
+    name: Charge price threshold
+    unit_of_measurement: €
+    min: 0
+    max: 0.5
+    step: 0.001
+  charge_duration :
+    name: Charge duration
+    unit_of_measurement: s
+    min: 0
+    max: 18000
+    step: 3600
+```
+
 
 ### Automation to force charge at very low import price
 
