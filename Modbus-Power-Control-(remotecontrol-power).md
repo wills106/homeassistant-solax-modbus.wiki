@@ -108,7 +108,7 @@ Although remotecontrol can be triggered manually and autorepeated for the desire
 The thresholds used by these automations can be configured through input_number entities.
 
 ### Automation parameters
-These automations use a couple of input_number declarations to be declared in config/configuration.yaml:
+The example automations shown below use a couple of input_number declarations to be declared in config/configuration.yaml:
 
 ```
 input_number:
