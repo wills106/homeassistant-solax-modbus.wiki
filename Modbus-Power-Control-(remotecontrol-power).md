@@ -73,6 +73,11 @@ The integration hides this complexity and implements one button to trigger a sin
 * `remotecontrol_duration`:
   The length of the time slot during which the `remotecontrol_trigger` action will work. This is expressed in seconds with a default of 20 seconds. Longer periods can be specified, but we recommend to consider the autorepeat function that will automatically retrigger the remote_control button after each polling cycle for longer period (remotecontrol_autorepeat_duration). The value of `remotecontrol_duration` should be at least 5 seconds longer that the specified polling rate (initial configuration of this integration). When the duration has expired (and there is no autorepeat active), the system will use the normal use mode and disregard the remotecontrol settings until the trigger button is activated again.
 
+* `remotecontrol_import_limit`:
+  In `Enabled Power Control` mode and `Enabled Battery Control` mode, the Grid import or export level can vary with the house load and PV power. This parameter makes it possible to perform 'power shaving', so that the import power can be limited to a defined max value. In `Enabled Grid Control` mode, this parameter has no sense as the import level is fixed. In this case, this parameter must be set to a high value.
+
+* `remotecontrol_export_limit`:
+  In `Enabled Power Control` mode and `Enabled Battery Control` mode, the Grid import or export level can vary with the house load and PV power. This parameter makes it possible to perform 'power shaving', so that the export power can be limited to a defined max value. In `Enabled Grid Control` mode, this parameter has no sense as the export level is fixed. In this case, this parameter must be set to a high value.
 
 ### Autorepeat function
 * `remotecontrol_aurorepeat_duration`:
