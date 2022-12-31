@@ -2,6 +2,12 @@
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
 
+***
+
+
+***
+
+
 ## Intro: active power notion
 As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
 
