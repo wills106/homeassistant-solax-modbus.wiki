@@ -9,8 +9,7 @@ This feature makes it possible to control the 'activepower' directly.
 
 As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
 
-* Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging.
-* With PV, Activepower seems to be:
+Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging. In general, with PV, Activepower seems to be:
 
 `Activepower = battery(_charge) - PV`.
 
