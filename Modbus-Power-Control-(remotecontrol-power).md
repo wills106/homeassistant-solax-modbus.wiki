@@ -50,6 +50,9 @@ The Solax Gen4 inverters use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
 
+With these parameters a power control dashboard card can be created:
+
+`          `
 <img width="541" alt="image" src="https://user-images.githubusercontent.com/11804014/210164271-2e08e9f2-7821-4e7c-9e33-64ae1248d15c.png">
 
 
@@ -136,7 +139,7 @@ input_number:
 ```
 This can be displayed as:
 
->>>    <img width="398" alt="image" src="https://user-images.githubusercontent.com/11804014/210164522-bd6d4f1c-dab4-499a-9da2-9b92411bf175.png">
+`          ` <img width="398" alt="image" src="https://user-images.githubusercontent.com/11804014/210164522-bd6d4f1c-dab4-499a-9da2-9b92411bf175.png">
 
 
 
