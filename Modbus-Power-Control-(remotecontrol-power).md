@@ -144,7 +144,8 @@ input_number:
     step: 3600
 ```
 This can be displayed as:
-<img width="398" alt="image" src="https://user-images.githubusercontent.com/11804014/210164522-bd6d4f1c-dab4-499a-9da2-9b92411bf175.png">
+
+>>>    <img width="398" alt="image" src="https://user-images.githubusercontent.com/11804014/210164522-bd6d4f1c-dab4-499a-9da2-9b92411bf175.png">
 
 
 
