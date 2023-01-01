@@ -83,7 +83,7 @@ The integration hides this complexity and implements one button to trigger a sin
 * `remotecontrol_import_limit`:
   In `Enabled Power Control` mode and `Enabled Battery Control` mode, the Grid import or export level can vary with the house load and PV power. This parameter makes it possible to perform 'peak shaving', so that the import power can be limited to a defined max value. In `Enabled Grid Control` mode, this parameter has no sense as the import level is fixed. In this case, this parameter must be set to a high value.
 
-* `remotecontrol_export_limit`:
+* `remotecontrol_export_limit`: (ATTENTION: not yet working as intended)
   In `Enabled Power Control` mode and `Enabled Battery Control` mode, the Grid import or export level can vary with the house load and PV power. This parameter makes it possible to perform 'peak shaving', so that the export power can be limited to a defined max value. In `Enabled Grid Control` mode, this parameter has no sense as the export level is fixed. In this case, this parameter must be set to a high value.
 
 ### Autorepeat function
