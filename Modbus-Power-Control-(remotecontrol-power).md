@@ -2,13 +2,11 @@
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
 
-***
-
 
 ***
+## Introduction: Active power notion
+***
 
-
-## Intro: active power notion
 As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
 
 * Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging.
@@ -45,11 +43,9 @@ House_load is not directly measured by the inverter, but it can be computed in 2
 
 
 ***
-
+## Solax Gen4 approach
 ***
 
-
-## Solax Gen4 approach
 The Solax Gen4 inverters use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
@@ -106,14 +102,9 @@ The state of the modbus power control can be monitored by examining following se
 - `reactive_power_lower`
 - `remotecontrol_autorepeat_remaining`
 
-
 ***
-
-***
-
-
 ## Example simple automations
-
+***
 Remotecontrol active power control is typically used in scenarios with dynamic prices that may change every hour (e.g. day-ahead-prices).
 
 Although remotecontrol can be triggered manually and autorepeated for the desired duration, it often makes sense to let an automation choose and activate the best remotecontrol active_power mode.
@@ -243,10 +234,10 @@ mode: single
 ```
 
 
-***
 
 ***
-
 # Solax Gen3 approach
+***
+
 To be documented 
 
