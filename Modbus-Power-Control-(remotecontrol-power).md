@@ -54,7 +54,8 @@ The Solax Gen4 inverters use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
 
-> > > <img width="479" alt="image" src="https://user-images.githubusercontent.com/11804014/209435476-955def5b-10da-4072-80c7-e55e6a4fbbd4.png">
+<img width="541" alt="image" src="https://user-images.githubusercontent.com/11804014/210164271-2e08e9f2-7821-4e7c-9e33-64ae1248d15c.png">
+
 
 
 ### Main trigger button
