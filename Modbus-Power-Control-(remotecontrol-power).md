@@ -29,7 +29,7 @@ or
 
 `Activepower = grid(_import) - house_load`
 
-Conclusion: we can look at Activepower in 2 ways:
+Conclusion: we can look at Activepower in 2 ways (both ways are correct):
 * `Activepower = grid(_import) - house_load`
 * `Activepower = battery(_charge) - PV`
 
