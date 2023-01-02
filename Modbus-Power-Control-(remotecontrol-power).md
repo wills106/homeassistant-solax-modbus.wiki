@@ -36,7 +36,7 @@ In these formulas:
 * Active power is positive for charge and negative for discharge
 
 
-House_load is not directly measured by the inverter, but it can be computed in 2 ways:
+`House_load` is not directly measured by the inverter, but it can be computed in 2 ways:
 * Including inverter losses:  `house_load = PV - measured_power(_export) - battery(_charge)`
 
 * or alternatively without inverter losses: `house_load = inverter_load - measured_power(_export)`
