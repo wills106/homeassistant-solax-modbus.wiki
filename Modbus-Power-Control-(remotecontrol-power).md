@@ -29,6 +29,9 @@ or
 
 `Activepower = grid(_import) - house_load`
 
+Conclusion: we can look at Activepower in 2 ways:
+* `Activepower = grid(_import) - house_load`
+* `Activepower = battery(_charge) - PV`
 
 In these formulas:
 * Battery(_charge) is positive for charge and negative for discharge
