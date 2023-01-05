@@ -198,7 +198,12 @@ Known Serial Numbers
 
 #### SolaX X1-Mini-n.n-G3 / X1-Boost
 
+SolaX Mini Inverters are not supported at the moment.
+Despite communicating over a RS485 connection they do no speak Modbus.
+SolaX Boost are unknown.
+
 Known Serial Numbers
+- MXA
 - XB3
 - XM3
 
