@@ -56,6 +56,10 @@ The Solax Gen4 inverters use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
 
+
+_Please note that the controls described in this section cannot throttle/limit the PV power. _
+_If needed, the `export_control_user_limit` entity can be modified in cases where the export needs to be limited by also limiting PV power. Unlike other entities described in this section, `export_control_user_limit` is written to EEPROM, so the amount of changes to this entity needs to be limited._
+
 With these parameters a power control dashboard card can be created:
 
 `          `
