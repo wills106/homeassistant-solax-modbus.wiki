@@ -258,12 +258,12 @@ action:
 mode: single
 ```
 
-### Automation to stop discharge at reasonably low import price
+### Automation to stop discharge at reasonably low import price (Houseload from Grid)
 
 Similar assumptions as above.
 
 ```
-alias: "Low consumption price - Houseload from grid "
+alias: Houseload from grid (and PV)
 description: ""
 trigger:
   - platform: time_pattern
@@ -271,12 +271,21 @@ trigger:
     seconds: "15"
 condition:
   - condition: numeric_state
-    entity_id: sensor.solax_remotecontrol_autorepeat_remaining
-    below: 3500
+    entity_id: sensor.solcast_forecast_remaining_today
+    below: 12
+    enabled: false
   - condition: template
     value_template: >-
-      {{states('sensor.xxx_consumption_price') <
+      {{states('sensor.ecopower_consumption_price') <
       states('input_number.no_discharge_price_threshold')}}
+  - condition: template
+    value_template: >-
+      {{states('sensor.ecopower_consumption_price') >=
+      states('input_number.charge_price_threshold')}}
+  - condition: template
+    value_template: >-
+      {{states('sensor.solax_battery_capacity') | float(10.0) <
+      states('input_number.target_soc') | float(0) + 3 }} 
 action:
   - service: number.set_value
     data:
@@ -285,7 +294,7 @@ action:
       entity_id: number.solax_remotecontrol_active_power
   - service: select.select_option
     data:
-      option: Enabled Power Control
+      option: Enabled Battery Control
     target:
       entity_id: select.solax_remotecontrol_power_control
   - service: number.set_value
