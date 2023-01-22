@@ -97,6 +97,12 @@ With these parameters a power control dashboard card can be created:
 
 Before issuing a `remotecontrol_trigger` button activation, an automation should make sure that the other remotecontrol_* parameters have the correct values. This also applies to manual interactions with the `remotecontrol_trigger` button.
 
+### Emulation of self-use and feedin-priority modes
+
+`remotecontrol_active_power` can also be used to emulate the standard self-use and feedin-priority modes:
+* self-use: choose `Enabled Grid Control` and set remotecontrol_active_power target to zero
+* feedin_priority: choose `Enabled Battery Control` and set remotecontrol_active_power taret to zero
+
 ### Related read-only sensors
 The state of the modbus power control can be monitored by examining following sensors:
 - `modbus_power_control`
