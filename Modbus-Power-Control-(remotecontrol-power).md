@@ -262,10 +262,11 @@ action:
 mode: single
 ```
 
-### Automation to stop discharge at reasonably low import price (Houseload from Grid)
+### Automation to stop discharge at reasonably low import price (Houseload from Grid - Feedin Priority)
 
 Similar assumptions as above.
-
+This automation will activate an equivalent of the feedin-priority standard mode.
+A variation for self-use mode can be created by replacing "Enabled Battery Control" by "Enabled Grid Control"
 ```
 alias: Houseload from grid (and PV)
 description: ""
