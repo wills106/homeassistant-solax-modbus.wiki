@@ -116,8 +116,8 @@ The state of the modbus power control can be monitored by examining following se
 ***
 
 `remotecontrol_active_power` can also be used to emulate the standard self-use and feedin-priority modes:
-* self-use: choose `Enabled Grid Control` and set remotecontrol_active_power target to zero
-* feedin_priority: choose `Enabled Battery Control` and set remotecontrol_active_power taret to zero
+* self-use: choose `Enabled Grid Control` and set remotecontrol_active_power target to zero (0)
+* feedin_priority: choose `Enabled Battery Control` and set remotecontrol_active_power target to zero (0)
 
 ***
 ## Example simple automations (for use during winter)
