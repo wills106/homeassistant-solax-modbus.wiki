@@ -180,10 +180,6 @@ condition:
       - condition: state
         entity_id: select.solax_charger_use_mode
         state: Feedin Priority
-  - condition: numeric_state
-    entity_id: sensor.solcast_forecast_remaining_today
-    below: 12
-    enabled: false
   - condition: template
     value_template: >-
       {{states('sensor.solax_battery_capacity') | float(10.0) <
