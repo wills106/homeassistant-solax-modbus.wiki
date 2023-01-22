@@ -270,10 +270,6 @@ trigger:
     minutes: "0"
     seconds: "15"
 condition:
-  - condition: numeric_state
-    entity_id: sensor.solcast_forecast_remaining_today
-    below: 12
-    enabled: false
   - condition: template
     value_template: >-
       {{states('sensor.ecopower_consumption_price') <
