@@ -142,10 +142,18 @@ input_number:
     min: 0
     max: 18000
     step: 3600
+  target_soc :
+    name: Target SOC
+    unit_of_measurement: '%'
+    min: 50
+    max: 98
+    step: 2
 ```
 This can be displayed as:
 
-`          ` <img width="398" alt="image" src="https://user-images.githubusercontent.com/11804014/210164522-bd6d4f1c-dab4-499a-9da2-9b92411bf175.png">
+`          ` 
+<img width="410" alt="image" src="https://user-images.githubusercontent.com/11804014/213909897-12094e31-aa61-47e5-aea4-e6b0aadb09e6.png">
+
 
 
 
@@ -156,12 +164,12 @@ This example assumes that:
 * the target charge level is fixed at 2500W in this example
 
 ```
-alias: Consumption price triggered gridcontrol charge
+alias: Gridcontrol charge
 description: ""
 trigger:
   - platform: template
     value_template: >-
-      {{states('sensor.xxx_consumption_price') <
+      {{states('sensor.ecopower_consumption_price') <
       states('input_number.charge_price_threshold')}}
 condition:
   - condition: or
@@ -173,8 +181,13 @@ condition:
         entity_id: select.solax_charger_use_mode
         state: Feedin Priority
   - condition: numeric_state
-    entity_id: sensor.solax_battery_capacity
-    below: 95
+    entity_id: sensor.solcast_forecast_remaining_today
+    below: 12
+    enabled: false
+  - condition: template
+    value_template: >-
+      {{states('sensor.solax_battery_capacity') | float(10.0) <
+      states('input_number.target_soc') | float(0) -2 }}
 action:
   - service: number.set_value
     data:
@@ -196,7 +209,6 @@ action:
     target:
       entity_id: button.solax_remotecontrol_trigger
 mode: single
-
 ```
 
 ### Automation to stop discharge at reasonably low import price
