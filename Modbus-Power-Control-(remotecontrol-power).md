@@ -210,6 +210,53 @@ action:
       entity_id: button.solax_remotecontrol_trigger
 mode: single
 ```
+### Automation to stop  this forced Grid Charge
+```
+alias: Gridcontrol charge - Stop
+description: ""
+trigger:
+  - platform: template
+    value_template: >-
+      {{states('sensor.solax_battery_capacity') >
+      states('input_number.target_soc')}}
+    enabled: true
+  - platform: template
+    value_template: >-
+      {{states('sensor.ecopower_consumption_price') >
+      states('input_number.charge_price_threshold')}}
+    enabled: false
+condition:
+  - condition: or
+    conditions:
+      - condition: state
+        entity_id: select.solax_remotecontrol_power_control
+        state: Enabled Grid Control
+      - condition: state
+        entity_id: select.solax_remotecontrol_power_control
+        state: Enabled Power Control
+action:
+  - service: select.select_option
+    data:
+      option: Enabled Battery Control
+    target:
+      entity_id:
+        - select.solax_remotecontrol_power_control
+  - service: number.set_value
+    data:
+      value: "0"
+    target:
+      entity_id: number.solax_remotecontrol_active_power
+  - service: number.set_value
+    data:
+      value: "3500"
+    target:
+      entity_id: number.solax_remotecontrol_autorepeat_duration
+  - service: button.press
+    data: {}
+    target:
+      entity_id: button.solax_remotecontrol_trigger
+mode: single
+```
 
 ### Automation to stop discharge at reasonably low import price
 
