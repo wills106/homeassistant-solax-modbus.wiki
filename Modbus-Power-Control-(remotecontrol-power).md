@@ -71,7 +71,7 @@ With these parameters a power control dashboard card can be created:
    button that triggers a new remotecontrol timeslot on the inverter. The behavior during this time slot is determined by a set of non-persistent parameter registers:
 
 ### Parameter entities
-* `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"`, `"Enabled Grid Control"` or `"Enabled Battery Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"` and `"Enabled Battery Control"` are target values computed by the integration. 
+* `remotecontrol_power_control`: either `"Disabled"`, `"Enabled Power Control"`, `"Enabled Grid Control"` or `"Enabled Battery Control"` . Future values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented yet. `"Enabled Grid Control"`, `"Enabled Battery Control"`, `"Enabled Self Use"` and `"Enabled Feedin Priority"` are target values computed by the integration. 
 
 * `remotecontrol_set_type`:
    Either `"Set"` or `"Update"`. Only "Set" has been tested and seems to work for updates also.
@@ -81,6 +81,8 @@ With these parameters a power control dashboard card can be created:
 > * When `remotecontrol_power_control` = `Enabled Power Control` is chosen, the target value refers to the battery interface where positive values will cause batteries to charge, negative values will make the batteries discharge. When the target is set to zero, in the presence of PV, the PV will go to the battery, the house load will come from the grid. If in addition to selecting this mode, `remote_control_import_limit` is set to Zero, the house load will come from PV and battery only.
 > * When `remotecontrol_power_control` = `Enabled Grid Control` is chosen, the target value refers to the grid interface where positive values mean import, negative values mean export. When using this mode, make sure that `remotecontrol_import_limit` is set to a high enough value so that the import target can be reached.
 > * When `remotecontrol_power_control` = `Enabled Battery Control` is chosen, the target value refers to the battery interface where positive values mean charge, negative values mean discharge. If target is set to zero, excess PV power will be sent to the grid.
+> * When `remotecontrol_power_control` = `Enabled Self Use`  is chosen, the target value is ignored and the system will emulate the standard self-use mode for the specified (autorepeat) duration
+> * When `remotecontrol_power_control` = `Enabled Feedin Priority` is chosen, the target value is ignored and the system will emulate the standard feedin-priority mode for the specified (autorepeat) duration
 
 * `remotecontrol_reactive_power`:
   Only tested with a zero value. Similar to remote_control_active power. We recommend to leave this parameter untouched as we cannot provide any guidance.
@@ -114,13 +116,6 @@ The state of the modbus power control can be monitored by examining following se
 - `reactive_power_lower`
 - `remotecontrol_autorepeat_remaining`
 
-***
-## Emulation of self-use and feedin-priority modes
-***
-
-`remotecontrol_active_power` can also be used to emulate the standard self-use and feedin-priority modes:
-* self-use: choose `Enabled Grid Control` and set remotecontrol_active_power target to zero (0)
-* feedin_priority: choose `Enabled Battery Control` and set remotecontrol_active_power target to zero (0)
 
 ***
 ## Example simple automations (for use during winter)
