@@ -260,7 +260,7 @@ action:
 mode: single
 ```
 
-### Automation to stop discharge at reasonably low import price (Houseload from Grid - Feedin Priority)
+### Automation to stop discharge at reasonably low import price (Houseload from Grid)
 
 Similar assumptions as above.
 This automation will activate an equivalent of the feedin-priority standard mode.
