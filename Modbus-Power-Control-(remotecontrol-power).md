@@ -1,4 +1,7 @@
-## In development - for advanced users - use at on own risk.
+## Why use Modbus power control (In development)
+
+Normal controls are written to EEPROM, so there are not well suited for use in automations
+
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
 
