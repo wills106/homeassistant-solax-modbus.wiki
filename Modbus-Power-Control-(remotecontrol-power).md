@@ -25,7 +25,7 @@ _Please note that the controls described in this section cannot throttle/limit t
 
 With these parameters a power control dashboard card can be created:
 
-<img width="339" alt="image" src="https://user-images.githubusercontent.com/11804014/216019257-412c8107-20b7-4af9-bf72-734377640f31.png">
+<img width="483" alt="image" src="https://user-images.githubusercontent.com/11804014/216019772-dc9fad51-2b94-4402-a8e7-1db602e5ffec.png">
 
 
 ### Main trigger button
