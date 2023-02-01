@@ -6,7 +6,7 @@ As we are still experimenting to find the proper controls that can be easily use
 
 
 ***
-## Introduction: Solax Active Power notion
+## Background Information: Solax Active Power notion
 ***
 
 As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
