@@ -1,4 +1,4 @@
-## Why use Modbus power control  (New)
+## Why use Modbus power control?
 
 Normal power controls are written to EEPROM, so there are not well suited for use in automations as the automation might write too often. 
 The Modbus power control commands (remotecontrol_xxx) are not stored in EEPROM and can be called as often as desired. The lifetime of these commands is however limited, so they need to be repeated frequently. Fortunately, this integration has an autorepeat option that makes these commands as easy to use as the normal power control parameters.
