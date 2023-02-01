@@ -5,48 +5,6 @@ This feature makes it possible to control the 'activepower' directly.
 As we are still experimenting to find the proper controls that can be easily used by automations, the interfaces described below may still change. This may break automations based on these parameters.
 
 
-***
-## Background Information: Solax Active Power notion
-***
-
-As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
-
-Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging. In general, with PV, Activepower seems to be:
-
-`Activepower = battery(_charge) - PV`.
-
-The total power balance can be expressed as:
-
-`battery(_charge) - PV + measured_power(_export) + house_load = 0`
-
-or 
-
-`Activepower + measured_power(_export) +  house_load` = 0
-
-or
-
-`Activepower = - measured_power(_export) - house_load`
-
-or 
-
-`Activepower = grid(_import) - house_load`
-
-Conclusion: we can look at Activepower in 2 ways (both ways are correct):
-* `Activepower = grid(_import) - house_load`
-* `Activepower = battery(_charge) - PV`
-
-In these formulas:
-* Battery(_charge) is positive for charge and negative for discharge
-* Measured_power(_export) is positive for grid export and negative for grid import power. Grid(_import) is the negative of this value
-* Active power is positive for charge and negative for discharge
-
-
-`House_load` is not directly measured by the inverter, but it can be computed in 2 ways:
-* Including inverter losses:  `house_load = PV - measured_power(_export) - battery(_charge)`
-
-* or alternatively without inverter losses: `house_load = inverter_load - measured_power(_export)`
-
-
 
 ***
 ## Solax Gen4 approach
@@ -115,6 +73,49 @@ The state of the modbus power control can be monitored by examining following se
 - `reactive_power_upper`
 - `reactive_power_lower`
 - `remotecontrol_autorepeat_remaining`
+
+
+***
+## Background Information: Solax Active Power notion
+***
+
+As we found no clear description of Solax Active Power, this sections describes our understanding, which may be wrong !
+
+Without PV, Activepower seems to be the amount of power injected or extracted into/from the battery. Positive means charging, negative discharging. In general, with PV, Activepower seems to be:
+
+`Activepower = battery(_charge) - PV`.
+
+The total power balance can be expressed as:
+
+`battery(_charge) - PV + measured_power(_export) + house_load = 0`
+
+or 
+
+`Activepower + measured_power(_export) +  house_load` = 0
+
+or
+
+`Activepower = - measured_power(_export) - house_load`
+
+or 
+
+`Activepower = grid(_import) - house_load`
+
+Conclusion: we can look at Activepower in 2 ways (both ways are correct):
+* `Activepower = grid(_import) - house_load`
+* `Activepower = battery(_charge) - PV`
+
+In these formulas:
+* Battery(_charge) is positive for charge and negative for discharge
+* Measured_power(_export) is positive for grid export and negative for grid import power. Grid(_import) is the negative of this value
+* Active power is positive for charge and negative for discharge
+
+
+`House_load` is not directly measured by the inverter, but it can be computed in 2 ways:
+* Including inverter losses:  `house_load = PV - measured_power(_export) - battery(_charge)`
+
+* or alternatively without inverter losses: `house_load = inverter_load - measured_power(_export)`
+
 
 
 ***
