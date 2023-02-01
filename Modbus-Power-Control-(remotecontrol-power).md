@@ -1,7 +1,9 @@
 ## Why use Modbus power control  (New)
 
 Normal power controls are written to EEPROM, so there are not well suited for use in automations as the automation might write too often. 
-The Modbus power control commands (remotecontrol_xxx) are not stored in EEPROM and can be called as often as desired. The lifetime of these commands is however limited, so they need to be repeated frequently. Fortunately, this integration has an autorepeat option that makes these commands as easy to use as the normal power control paramters.
+The Modbus power control commands (remotecontrol_xxx) are not stored in EEPROM and can be called as often as desired. The lifetime of these commands is however limited, so they need to be repeated frequently. Fortunately, this integration has an autorepeat option that makes these commands as easy to use as the normal power control parameters.
+
+To make it even more easier to use, an emulation of the self_use and feedin_priority modes is offered (next to the grid_control and battery_control option).
 
 Currently, this section only applies to Solax GEN4 hybrid inverters. A section for GEN3 might be added later.
 This feature makes it possible to control the 'activepower' directly.
