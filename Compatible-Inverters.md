@@ -212,6 +212,12 @@ Try plugin_solis & plugin_solis_old
 Known Serial Numbers
 - ???
 
+#### Growatt
+Try plugin_growatt
+
+Known Serial Numbers
+- ???
+
 #### Sofar Solar
 Try plugin_sofar & plugin_sofar_old
 
@@ -226,8 +232,14 @@ Try plugin_solis & plugin_solis_old
 Known Serial Numbers
 - ???
 
+#### Growatt
+Try plugin_growatt
+
+Known Serial Numbers
+- ???
+
 #### Sofar Solar
 Try plugin_sofar & plugin_sofar_old
 
-Known Serial Number
+Known Serial Numbers
 - ???
