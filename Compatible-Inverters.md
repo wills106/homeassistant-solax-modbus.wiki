@@ -53,33 +53,11 @@ Known Serials
 Known Serials
 - SS2E
 
-## SolaX Gen2
+## SolaX
 
-### Single Phase
+### AC / Battery Storage
 
-![Image of SK-TL](https://user-images.githubusercontent.com/18155231/161395577-ebb13fd8-d6b5-4001-8048-cce119299a7b.png)
-
-SK-TL (External BMS)
-
-Known Serials
-- L30E
-- L37E
-- L50E
-
-SK-SU (Built in BMS)
-
-Known Serials
-- U30E
-- U37E
-- U50E
-
-### Three Phase
-
-?
-
-## SolaX Gen3
-
-### Single Phase
+#### Single Phase
 
 #### AC / RetroFit
 
@@ -89,8 +67,52 @@ X1-AC-n.n
 
 > Must be connected by serial Modbus.
 
-Known Serial Numbers
+Known Serial Numbers G3
 - XAC36 (3.6kW version)
+
+Known Serial Numbers G4
+- PRE
+- PRI
+
+### Three Phase
+
+#### RetroFit G3
+
+X3-Fit-nn.nx
+
+> Must be connected by serial Modbus.
+
+Known Serial Numbers
+- F3D
+- F3E
+
+### Hybrid Gen2
+
+#### Single Phase
+
+![Image of SK-TL](https://user-images.githubusercontent.com/18155231/161395577-ebb13fd8-d6b5-4001-8048-cce119299a7b.png)
+
+SK-TL (External BMS)
+
+Known Serials
+- L30
+- L37
+- L50
+
+SK-SU (Built in BMS)
+
+Known Serials
+- U30
+- U37
+- U50
+
+#### Three Phase
+
+?
+
+### Hybrid Gen3
+
+#### Single Phase
 
 #### Hybrid
 
@@ -104,21 +126,7 @@ Known Serial Numbers
 - HUE
 - XRE
 
-#### PV Only
-
-xxx
-
-### Three Phase
-
-#### AC / RetroFit
-
-X3-Fit-nn.nx
-
-> Must be connected by serial Modbus.
-
-Known Serial Numbers
-- F3D
-- F3E
+#### Three Phase
 
 #### Hybrid
 
@@ -131,10 +139,10 @@ Known Serial Numbers
 - H3PE
 - H3UE
 
-## SolaX Gen4 (Qcells Q.VOLT HYB-G3)
+### Hybrid Gen4 (Qcells Q.VOLT HYB-G3)
 > The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
 
-### Single Phase
+#### Single Phase
 
 X1-Hybrid-n.n-x
 
@@ -146,7 +154,7 @@ Known Serial Number
 - H460
 - H475
 
-### Three Phase
+#### Three Phase
 ![image](https://user-images.githubusercontent.com/11804014/160820148-64e35340-2122-4400-a76b-f14401f5cb93.png)
 
 X3-Hybrid-n.n-x
@@ -158,18 +166,29 @@ Known Serial Numbers
 - H34B
 - H34T
 
-X3-RetroFit
+### PV Only
 
-> Must be connected by serial Modbus.
+#### Single Phase
+
+X1-Air, X1-Boost & X1-Mini
+
+Only Firmware Arm 1.37 and above is supported.
+
+**Modbus needs to be enabled in your Admin Menu on the Inverter.**
+
+Firmware version below use a non standard protocol over RS485, they do no speak Modbus.
 
 Known Serial Numbers
-- PRI
+- XB3
+- XMA
+- XM3
 
-## Other SolaX Inverters
-
-### Three Phase
+#### Three Phase
 
 X3 MIC
+
+On Gen1 Modbus Power Meter support is provided with Firmware Arm 1.38 and above.
+Gen2 does not provide reading from a Modbus Power Meter at present.
 
 > Must be connected by serial Modbus.
 > Don't poll below 5s, don't perform initial connection while Inverter asleep!
@@ -177,6 +196,9 @@ X3 MIC
 Known Serial Numbers
 - MC10
 - MC20
+- MC21
+- MC5
+- MC7
 - MP15
 - MU80
 
@@ -195,17 +217,6 @@ Try plugin_sofar & plugin_sofar_old
 
 Known Serial Numbers
 - ???
-
-#### SolaX X1-Mini-n.n-G3 / X1-Boost
-
-SolaX Mini Inverters are not supported at the moment.
-Despite communicating over a RS485 connection they do no speak Modbus.
-SolaX Boost are unknown.
-
-Known Serial Numbers
-- MXA
-- XB3
-- XM3
 
 ### Three Phase
 
