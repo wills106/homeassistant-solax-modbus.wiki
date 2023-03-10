@@ -41,6 +41,7 @@ With these parameters a power control dashboard card can be created:
 * * `"Enabled Battery Control"`,
 * * `"Enabled Self Use"`,
 * * `"Enabled Feedin Priority"`
+* * `"Enabled No Discharge"`
 
 > Solax values `"Enabled Quantity Control"` and `"Enabled SOC Target Control"` are not implemented. 
 
@@ -56,6 +57,7 @@ With these parameters a power control dashboard card can be created:
 > * When `remotecontrol_power_control` = `Enabled Battery Control` is chosen, the target value refers to the battery interface where positive values mean charge, negative values mean discharge. If target is set to zero, excess PV power will be sent to the grid.
 > * NEW: When `remotecontrol_power_control` = `Enabled Self Use` is chosen, the target value is ignored and the system will emulate the standard self-use mode for the specified (autorepeat) duration. This mode may not be as accurate/responsive as the builtin self_use mode.
 > * NEW: When `remotecontrol_power_control` = `Enabled Feedin Priority` is chosen, the target value is ignored and the system will emulate the standard feedin-priority mode for the specified (autorepeat) duration. This mode may not be as accurate/responsive as the builtin feedin_priority mode.
+> * NEW: When `remotecontrol_power_control` = `Enabled No Discharge` is chosen, the target value is ignored and the system will make sure that the battery does not discharge. Houseload will be provided by PV, and when PV is insufficient, from Grid.
 
 * `remotecontrol_reactive_power`:
   Only tested with a zero value. Similar to remote_control_active power. We recommend to leave this parameter untouched as we cannot provide any guidance.
