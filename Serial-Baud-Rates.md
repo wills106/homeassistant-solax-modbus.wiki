@@ -7,7 +7,7 @@ Check the LCD to ensure the Inverter is matched to the RS485 device.
 
 9600 **Do not set polling below 5s**
 
-### SolaX Gen3 - Inverters missing built in Ethernet:
+### SolaX Gen3 - Inverters missing built in Ethernet (X1-AC etc):
 
 115200
 
