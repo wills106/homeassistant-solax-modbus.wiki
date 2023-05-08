@@ -4,15 +4,24 @@ Energy Dashboard isn't actually live. It lags behind by an hour.
 ![image](https://user-images.githubusercontent.com/18155231/200118632-2b07a0f5-83ee-49b6-8093-87966a71d11c.png)
 
 ### Electricity Grid
-Grid consumption - sensor.solax_today_s_import_energy
-Return to grid - sensor.solax_today_s_export_energy
+- SolaX Gen2
+  - Grid consumption - You need to enable "Grid Import Total"
+  - Return to grid - You need to enable "Grid Export Total"
+- SolaX Gen 3 & Gen4
+  - Grid consumption - sensor.solax_today_s_import_energy
+  - Return to grid - sensor.solax_today_s_export_energy
 
 ### Solar Panels
-Solar production - sensor.solax_today_s_solar_energy
+- SolaX Gen2 - 4
+  - Solar production - sensor.solax_today_s_solar_energy
 
 ### Home Battery Storage
-Energy going to the battery (kWh) - sensor.solax_battery_input_energy_today
-Energy coming out of the battery (kWh) - sensor.solax_battery_output_energy_today
+- SolaX Gen2
+  - Energy going to the battery (kWh) - You need to enable "Battery Input Energy Total"
+  - Energy coming out of the battery (kWh) - You need to enable "Battery Output Energy Total"
+- SolaX Gen3 & Gen4
+  - Energy going to the battery (kWh) - sensor.solax_battery_input_energy_today
+  - Energy coming out of the battery (kWh) - sensor.solax_battery_output_energy_today
 
 ## [Power Distribution Card](https://github.com/JonahKr/power-distribution-card)
 Real Time Visualisation of Energy flows
