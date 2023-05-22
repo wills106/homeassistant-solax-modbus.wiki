@@ -2,6 +2,10 @@
 
 # Energy Storage Control Switch
 
+## Auto Mode - No Grid Charge
+> Description
+## Timed Charge/Discharge - No Grid Charge
+> This retains the functionality of the timed charge/discharge mode but limits the battery charging to solar only.
 ## Auto Mode
 > Description
 ## Timed Charge/Discharge
