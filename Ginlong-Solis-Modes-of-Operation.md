@@ -6,8 +6,20 @@
 > Description
 ## Timed Charge/Discharge - No Grid Charge
 > This retains the functionality of the timed charge/discharge mode but limits the battery charging to solar only.
-## Auto Mode
-> Description
+
+## Auto Mode / Self-Use
+> For most people, this will be the most common mode of operation.
+In this mode, the home load will come from following sources in the given priority:
+> * Solar, for the amount of solar energy available
+> * Battery, as long as the battery State Of Charge (SOC) is above the "Battery Capacity" level (Default 10%)
+> * Grid, for the remaining missing power
+
+> Excess solar energy will go to Battery first, till the battery reaches the nearly full level.
+Once the battery is nearly full (95%), excess energy will go to the grid. Once the battery is completely full, all excess energy will go to the grid.
+
+> ~The power sent to the grid can be limited with the "Export Control User Limit" parameter.
+Battery charge and discharge currents can be limited with the "Battery Charge Max Current" and "Battery Discharge Max Current" parameters.~
+
 ## Timed Charge/Discharge
 > Description
 ## Off-Grid Mode
