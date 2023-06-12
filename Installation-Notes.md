@@ -68,7 +68,7 @@ It should be possible to connect multiple inverters to the same Waveshare adapte
 
 ### Special cases
 
-Some users have a less straightforward setup with more than one Waveshare device. It might be worth reading https://github.com/alienatedsec/solis-ha-modbus-cloud#configuration in this case.
+Some users have a less straightforward setup with more than one Waveshare device. It might be worth reading https://github.com/alienatedsec/solis-ha-modbus-cloud#configuration in this case (special case meant for Solis with Solis cloud access)
 
 ***
 
