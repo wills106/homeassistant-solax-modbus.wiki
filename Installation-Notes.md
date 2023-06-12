@@ -65,6 +65,11 @@ Do not tick the Serial RS485 flag; the serial port is ignored in this setup.
 ### Multiple inverters connected to one Waveshare adapter
 It should be possible to connect multiple inverters to the same Waveshare adapter. The inverters must have different Modbus addresses, so you need to change the Modbus addresses of the inverters first. Then you need to delete your SolaX integration(s) and re-install one instance for each inverter. The configuration dialogue allows you to set the Modbus address.
 
+
+### Special cases
+
+Some users have a less straightforward setup with more than one Waveshare device. It might be worth reading https://github.com/alienatedsec/solis-ha-modbus-cloud#configuration in this case.
+
 ***
 
 
