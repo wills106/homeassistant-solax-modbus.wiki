@@ -1,8 +1,15 @@
-
-
 WARNING: Work in progress, some of this information may be inaccurate. Use at your own risk
 
 WARNING: most of the writeable parameters are written to EEPROM of the inverter after each modification. EEPROM has a limited (typically 100000) number of write cycles, so be careful that your automations do not modify these parameters too frequently.
+
+## Export Control User Limit
+By default "Export Control User Limit" is based off the datasheet for your specific model. This is to make the slider on the number entity more manageable.
+
+If you are running multiple Inverters at a property you will limit the total Grid Export to the maximum value "Export Control User Limit" is set to.
+
+To allow maximum export you can override "Export Control User Limit" with "Config Max Export" (Disabled by default) you can then define a new upper limit which will apply to "Export Control User Limit"
+
+This override also applies to "External Generation Max Charge" "Remotecontrol Active Power" & "Remotecontrol Import Limit" 
 
 ## Self Use
 > For most people, this will be the most common mode of operation.
