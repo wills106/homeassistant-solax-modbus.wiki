@@ -1,9 +1,9 @@
 ## Export Control User Limit
-> By default "Export Control User Limit" is based off the datasheet for your specific model. This is to make the slider on the number entity more manageable.
->
-> If you are running multiple Inverters at a property you will limit the total Grid Export to the maximum value "Export Control User Limit" is set to.
->
-> To allow maximum export you can override "Export Control User Limit" with "Config Max Export" (Disabled by default) you can then define a new upper limit which will apply to "Export Control User Limit"
+By default "Export Control User Limit" is based off the datasheet for your specific model. This is to make the slider on the number entity more manageable.
+
+If you are running multiple Inverters at a property you will limit the total Grid Export to the maximum value "Export Control User Limit" is set to.
+
+To allow maximum export you can override "Export Control User Limit" with "Config Max Export" (Disabled by default) you can then define a new upper limit which will apply to "Export Control User Limit"
 
 
 # Gen2 & Gen3 Modes of operation
