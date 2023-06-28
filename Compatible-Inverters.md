@@ -92,6 +92,8 @@ Known Serial Numbers
 
 ![Image of SK-TL](https://user-images.githubusercontent.com/18155231/161395577-ebb13fd8-d6b5-4001-8048-cce119299a7b.png)
 
+> Features built in Ethernet
+
 SK-TL (External BMS)
 
 Known Serials
@@ -118,6 +120,8 @@ Known Serials
 
 ![image](https://user-images.githubusercontent.com/18155231/160693214-5b61caa1-2ffc-4fd4-a9f3-9db1c45c29dc.png)
 
+> Features built in Ethernet
+
 X1-Hybrid-n.n-x-x
 
 Known Serial Numbers
@@ -134,13 +138,15 @@ X3-Hybrid-nn-x-x
 
 X3-Hybrid-n.n-x-x
 
+> Features built in Ethernet (might not be labeled as Ethernet, check this [discussion](https://github.com/wills106/homeassistant-solax-modbus/discussions/303))
+
 Known Serial Numbers
 - H3DE
 - H3PE
 - H3UE
 
 ### Hybrid Gen4 (Qcells Q.VOLT HYB-G3)
-> The Gen4 inverters (currently) do not listen to the modbus requests over the Ethernet/Wifi/TCP port. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
+> The Gen4 inverters do not feature built in Ethernet. An external RS485 adapter is required. See [Gen4-Installation-Notes](Gen4-Installation-Notes) wiki page.
 
 #### Single Phase
 
