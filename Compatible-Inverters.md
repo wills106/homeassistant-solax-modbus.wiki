@@ -232,8 +232,16 @@ Known Serial Numbers
 
 ### Two Phase (Split Phase)
 
-#### SolaX Power - A1 / J1
+#### SolaX Power - A1
 Try plugin_solax_a1j1
+
+Known Serial Numbers
+- ???
+
+#### SolaX Power - J1
+Try plugin_solax_a1j1
+
+> Must be connected by serial Modbus.
 
 Known Serial Numbers
 - ???
