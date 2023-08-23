@@ -230,6 +230,14 @@ Try plugin_sofar & plugin_sofar_old
 Known Serial Numbers
 - ???
 
+### Two Phase (Split Phase)
+
+#### SolaX Power - A1 / J1
+Try plugin_solax_a1j1
+
+Known Serial Numbers
+- ???
+
 ### Three Phase
 
 #### Ginlong Solis
@@ -246,12 +254,6 @@ Known Serial Numbers
 
 #### Sofar Solar
 Try plugin_sofar & plugin_sofar_old
-
-Known Serial Numbers
-- ???
-
-#### SolaX Power - A1 / J1
-Try plugin_solax_a1j1
 
 Known Serial Numbers
 - ???
