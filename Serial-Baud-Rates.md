@@ -14,3 +14,7 @@ Check the LCD to ensure the Inverter is matched to the RS485 device.
 ### SolaX Gen4:
 
 19200
+
+### SolaX J1:
+
+19200
