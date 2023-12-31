@@ -172,6 +172,13 @@ input_number:
     min: 50
     max: 98
     step: 2
+
+input_boolean:
+
+  charge_from_grid:
+    name: Charge From Grid Enable
+  no_discharge_enabled:
+    name: No Discharge Enable
 ```
 This can be displayed as:
 
