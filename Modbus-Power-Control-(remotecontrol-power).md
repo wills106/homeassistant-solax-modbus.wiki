@@ -251,7 +251,7 @@ mode: single
 
 ```
 
-### automation to stop this charge
+### Automation to stop this charge
 
 ```
 alias: Gridcontrol charge - Stop
