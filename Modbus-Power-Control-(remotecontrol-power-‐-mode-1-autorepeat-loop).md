@@ -25,7 +25,7 @@ On the Gen4, these actions are not stored in EEPROM, so they can be executed fre
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
 
 
-_Please note that the controls described in this section cannot throttle/limit the PV power. If needed, the `export_control_user_limit` entity can be modified in cases where the export needs to be limited by also limiting PV power. Unlike other entities described in this section, `export_control_user_limit` is written to EEPROM, so the amount of changes to this entity needs to be limited.  We are addding a mode 8 alternative that can limit the PV power without modifying export_control_user_limit. See the separate wiki page for Mode 8. _ 
+__Please note that the controls described in this section cannot throttle/limit the PV power. If needed, the `export_control_user_limit` entity can be modified in cases where the export needs to be limited by also limiting PV power. Unlike other entities described in this section, `export_control_user_limit` is written to EEPROM, so the amount of changes to this entity needs to be limited.  We are addding a mode 8 alternative that can limit the PV power without modifying export_control_user_limit. See the separate wiki page for Mode 8. _ _
 
 With these parameters a power control dashboard card can be created:
 
