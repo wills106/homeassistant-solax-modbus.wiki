@@ -16,5 +16,33 @@ As we are still experimenting to find the proper controls that can be easily use
 
 A similar autorepeat mechanism is under development for mode 1
 
+***
+## Solax Gen4 approach for Mode 8
+***
+
+The Solax Gen4 inverters and higher use a modbus write_multiple_registers command.
+On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
+The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
+
+* powercontrolmode8_trigger: trigger button for activating mode 8
+* remotecontrol_power_control_mode: Select the submode:
+  * disabled
+  * Mode 8 - PV and Bat control - Duration
+  * Negative Injection Price
+  * Negative Injection and Consumption Price
+* remotecontrol_pv_power_limit: maximum PV power; is automatically recomputed in the Negative Price submodes. an initial max value is needed however
+* remotecontrol_push_mode_power_8_9: positive numbers are discharge, negative numbers charge; is automatically computed in the Negative Price submodes
+* remotecontrol_target_soc_8_9 (not yet used)
+* remotecontrol_duration: we recommend to keep the default value of 20s
+* remotecontrol_autorepeat_duration: typically a couple of hours - e..g duration of the negative price
+* remotecontrol_timeout: can be left 0 or set to a few seconds more than the polling interval
+
+With these parameters a power control dashboard card can be created:
+
+<img width="503" height="670" alt="image" src="https://github.com/user-attachments/assets/08555a38-5b42-4155-97c4-7d63b4d3bb9c" />
+
+
+
+
 
 To be completed ...
