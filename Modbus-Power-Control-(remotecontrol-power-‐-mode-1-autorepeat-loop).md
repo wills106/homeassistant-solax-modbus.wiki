@@ -10,7 +10,8 @@ This feature makes it possible to control the 'activepower' directly.
 
 As we are still experimenting to find the proper controls that can be easily used by automations, the interfaces described below may still change. This may break automations based on these parameters.
 
-The work described here uses mode 1 from the Solax KB document: [KB document : ](https://kb.solaxpower.com/solution/detail/2c9fa4148ecd09eb018edf67a87b01d2)
+The work described here uses mode 1 from the Solax KB document: [KB document : SolaX_VPP function Definition of ESS](https://kb.solaxpower.com/solution/detail/2c9fa4148ecd09eb018edf67a87b01d2). This document seems to apply to Gen4 and higher inverters.
+
 A similar autorepeat mechanism is under development for mode 8
 
 
