@@ -43,6 +43,8 @@ With these parameters a power control dashboard card can be created:
 
 
 
+Modifying these parameters has no direct effect, the autorepeat loop is only activated when the trigger button is pressed.
+For deactivating these modes, select "Disabled" and click the trigger button again.
 
 
 To be completed ...
