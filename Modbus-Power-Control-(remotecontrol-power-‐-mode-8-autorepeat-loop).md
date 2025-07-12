@@ -16,6 +16,10 @@ As we are still experimenting to find the proper controls that can be easily use
 
 A similar autorepeat mechanism is under development for mode 1
 
+### KNOWN BUGS: (Work in progress):
+* When the battery gets fully charged, the systems seems to automatically change to mode6 (Self consume - Charge an Discharge), this mode does not limit PV anymore and may export power when prices are still negative.
+* In case the mode does not terminate, the new modes can be disabled with the Mode 1 Disabled selection followed by a click on the Mode 1 trigger button
+
 ***
 ## Solax Gen4 approach for Mode 8
 ***
