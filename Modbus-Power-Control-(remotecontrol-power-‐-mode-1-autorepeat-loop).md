@@ -14,13 +14,14 @@ The work described here uses mode 1 from the Solax KB document: [KB document : S
 
 A similar autorepeat mechanism is under development for mode 8
 
-
+### Note:
+For people using external tasks to control the power, the _remotecontrol_xxx_direct_ versions of the entities could be used. This is outside the scope if this wiki page.
 
 ***
-## Solax Gen4 approach
+## Solax Gen4 approach - Mode 1
 ***
 
-The Solax Gen4 inverters use a modbus write_multiple_registers command.
+The Solax Gen4 inverters and higher use a modbus write_multiple_registers command.
 On the Gen4, these actions are not stored in EEPROM, so they can be executed frequently.
 The integration hides this complexity and implements one button to trigger a single or repeated update(s). The action behind this button is configurable through 6 parameter entities.
 
