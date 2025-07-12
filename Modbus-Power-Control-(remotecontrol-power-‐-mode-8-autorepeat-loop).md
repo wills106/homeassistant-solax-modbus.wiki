@@ -11,10 +11,12 @@ Solax has documented the remotecontrol commands for Gen4 (and higher) in this KB
 In this page, we focus on the mode 8 type of remotecontrol. This mode 8 is capable of limiting the PV power, a feature that is interesting in times of negative injection of consumption prices. 
 
 
+A similar autorepeat mechanism is available for mode 1; see the dedicated wiki page
 
-As we are still experimenting to find the proper controls that can be easily used by automations, the interfaces described below may still change. This may break automations based on these parameters.
 
-A similar autorepeat mechanism is under development for mode 1
+### Note:
+For people using external tasks to control the power, the _remotecontrol_xxx_direct_ versions of the entities could be used. This is outside the scope if this wiki page.
+
 
 ### KNOWN BUGS: (Work in progress):
 * When the battery gets fully charged (or when the specified duration expires), the systems sometimes seems to automatically change to mode6 (Self consume - Charge an Discharge), this mode does not limit PV anymore and may export power when prices are still negative. Further work is necassary to understand this.
