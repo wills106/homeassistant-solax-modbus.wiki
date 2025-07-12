@@ -32,10 +32,12 @@ The integration hides this complexity and implements one button to trigger a sin
   * Negative Injection and Consumption Price
 * remotecontrol_pv_power_limit: maximum PV power; is automatically recomputed in the Negative Price submodes. an initial max value is needed however
 * remotecontrol_push_mode_power_8_9: positive numbers are discharge, negative numbers charge; is automatically computed in the Negative Price submodes
+* remotecontrol_import_limit: can be used to limit the maximum import from grid
 * remotecontrol_target_soc_8_9 (not yet used)
 * remotecontrol_duration: we recommend to keep the default value of 20s
 * remotecontrol_autorepeat_duration: typically a couple of hours - e..g duration of the negative price
 * remotecontrol_timeout: can be left 0 or set to a few seconds more than the polling interval
+
 
 With these parameters a power control dashboard card can be created:
 
