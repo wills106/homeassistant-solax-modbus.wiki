@@ -147,9 +147,6 @@ conditions:
       - condition: state
         entity_id: sensor.solax_modbus_power_control
         state: Individual Setting – Duration Mode
-  - condition: state
-    entity_id: sensor.solax_modbus_power_control
-    state: Individual Setting - Duration Mode
 actions:
   - action: select.select_option
     metadata: {}
@@ -157,8 +154,12 @@ actions:
       option: Disabled
     target:
       entity_id: select.solax_remotecontrol_power_control_mode
+  - action: button.press
+    metadata: {}
+    data: {}
+    target:
+      entity_id: button.solax_powercontrolmode8_trigger
 mode: single
-
 
 ```
 
