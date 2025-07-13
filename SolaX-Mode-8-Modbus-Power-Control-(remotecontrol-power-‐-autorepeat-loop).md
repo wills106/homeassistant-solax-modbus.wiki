@@ -78,9 +78,6 @@ triggers:
     seconds: "14"
 conditions:
   - condition: numeric_state
-    entity_id: sensor.solax_battery_capacity
-    above: 90
-  - condition: numeric_state
     entity_id: sensor.dynamic_grid_prices_injection_price
     below: -0.0021
   - condition: numeric_state
