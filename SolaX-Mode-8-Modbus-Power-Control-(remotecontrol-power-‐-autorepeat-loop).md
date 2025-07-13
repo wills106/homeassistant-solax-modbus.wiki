@@ -56,5 +56,59 @@ With these parameters a power control dashboard card can be created:
 Modifying these parameters has no direct effect, the autorepeat loop is only activated when the trigger button is pressed.
 For deactivating these modes, select "Disabled" and click the trigger button again.
 
+## Example automation: Negative injection prices
+This sample automation will activate the 'Negative Injection Price' mode when the battery is nearly full. We deliberately do not activate it whenever injection prices are negative, to reduce the inaccuracies of the relatively slow autorepeat loop.
 
+```
+alias: Negative Price - Mode 8
+description: ""
+triggers:
+  - entity_id:
+      - sensor.dynamic_grid_prices_injection_price
+    below: -0.0021
+    trigger: numeric_state
+  - trigger: numeric_state
+    entity_id:
+      - sensor.solax_battery_capacity
+    above: 91
+  - trigger: time_pattern
+    minutes: /15
+    seconds: "14"
+conditions:
+  - condition: numeric_state
+    entity_id: sensor.solax_battery_capacity
+    above: 90
+  - condition: numeric_state
+    entity_id: sensor.dynamic_grid_prices_injection_price
+    below: -0.0021
+  - condition: numeric_state
+    entity_id: sensor.solax_battery_capacity
+    above: 91
+actions:
+  - action: select.select_option
+    metadata: {}
+    data:
+      option: Negative Injection Price
+    target:
+      entity_id: select.solax_remotecontrol_power_control_mode
+  - action: number.set_value
+    metadata: {}
+    data:
+      value: "3594"
+    target:
+      entity_id: number.solax_remotecontrol_autorepeat_duration
+  - action: number.set_value
+    metadata: {}
+    data:
+      value: "20"
+    target:
+      entity_id: number.solax_remotecontrol_duration
+  - action: button.press
+    metadata: {}
+    data: {}
+    target:
+      entity_id: button.solax_powercontrolmode8_trigger
+mode: single
+
+```
 To be completed ...
