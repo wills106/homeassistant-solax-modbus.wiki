@@ -146,7 +146,7 @@ conditions:
         state: Self Consume - C/D Mode
       - condition: state
         entity_id: sensor.solax_modbus_power_control
-        state: Individual Setting – Duration Mode
+        state: Individual Setting - Duration Mode
 actions:
   - action: select.select_option
     metadata: {}
