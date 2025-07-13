@@ -82,6 +82,9 @@ conditions:
     entity_id: sensor.dynamic_grid_prices_injection_price
     below: -0.0021
   - condition: numeric_state
+    entity_id: sensor.dynamic_grid_prices_consumption_price
+    above: 0
+  - condition: numeric_state
     entity_id: sensor.solax_battery_capacity
     above: 91
 actions:
@@ -102,13 +105,15 @@ actions:
     data:
       value: "20"
     target:
-      entity_id: number.solax_remotecontrol_duration
+      entity_id:
+        - number.solax_remotecontrol_duration
   - action: button.press
     metadata: {}
     data: {}
     target:
       entity_id: button.solax_powercontrolmode8_trigger
 mode: single
+
 
 ```
 
