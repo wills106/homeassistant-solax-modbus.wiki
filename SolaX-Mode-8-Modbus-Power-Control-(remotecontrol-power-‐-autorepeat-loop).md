@@ -40,7 +40,7 @@ The integration hides this complexity and implements one button to trigger a sin
   * **Negative Injection and Consumption Price**: In this submode, PV will be limited to zero and battery will be charged from the grid (house load also from grid)
 * remotecontrol_pv_power_limit: maximum PV power; is automatically recomputed in the Negative Price submodes. an initial max value is needed however
 * remotecontrol_push_mode_power_8_9: positive numbers are discharge, negative numbers charge; is automatically computed in the Negative Price submodes
-* remotecontrol_import_limit: can be used to limit the maximum import from grid. This limmitation is active in all submodes, so make sure to set this parameter to a proper value. Please note that the import limitation will only work as long as the battery is not empty.
+* remotecontrol_import_limit: can be used to limit the maximum import from grid. This limmitation is active in all submodes, so make sure to set this parameter to a proper value. Please note that the import limitation will only work as long as the battery is not empty. In regions where the maximum import has a financial impact (e.g. part of Belgium), the autorepeat approach may have an advantage over the _direct alternative.
 * remotecontrol_target_soc_8_9 (not yet used)
 * remotecontrol_duration: we recommend to keep the default value of 20s
 * remotecontrol_autorepeat_duration: typically a couple of hours - e..g duration of the negative price
