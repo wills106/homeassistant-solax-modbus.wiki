@@ -2,7 +2,7 @@
 
 ## Why use Modbus power control?
 
-Normal power controls are written to EEPROM, so there are not well suited for use in automations as the automation might write too often. 
+Normal power controls are rather static and are written to EEPROM, so they are not well suited for use in automations as the automation might change the values too often. 
 The Modbus power control commands (remotecontrol_xxx) are not stored in EEPROM and can be called as often as desired. The lifetime of some of these commands is however limited, so they need to be repeated frequently as the house load and PV power may vary quickly. 
 An external task or process could interact with the integration every few seconds, but this might cause an unnecessary overhead.
 Fortunately, this integration has an autorepeat option that makes these commands as easy to use as the normal power control parameters.
