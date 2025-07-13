@@ -58,6 +58,7 @@ For deactivating these modes, select "Disabled" and click the trigger button aga
 
 ## Example automation: Negative injection prices
 This sample automation will activate the 'Negative Injection Price' mode when the battery is nearly full. We deliberately do not activate it whenever injection prices are negative, to reduce the inaccuracies of the relatively slow autorepeat loop.
+These examples assume you have an integration that provides the current injection and consumption price (in my case dynamic_grid_prices).
 
 ### Automation to start negative prices mode:
 
