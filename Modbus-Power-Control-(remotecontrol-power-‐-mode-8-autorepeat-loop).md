@@ -14,8 +14,9 @@ In this page, we focus on the mode 8 type of remotecontrol. This mode 8 is capab
 A similar autorepeat mechanism is available for mode 1; see the dedicated wiki page
 
 
-### Note:
-For people using external tasks to control the power, the _remotecontrol_xxx_direct_ versions of the entities could be used. This is outside the scope if this wiki page.
+### Notes:
+* For people using external tasks to control the power, the _remotecontrol_xxx_direct_ versions of the entities could be used. This is outside the scope if this wiki page.
+* Although the addition of Mode 8 in new firmwares is a big enhancement, we still feel there is a missing mode that focusses on the grid interface and can limit the PV in case of negative prices. Our Mode 8 autorepeat loop tries to emulate this, but can only adjust every polling cycle, a firmware based solution could react faster.
 
 
 ### KNOWN BUGS: (Work in progress):
