@@ -20,7 +20,7 @@ A similar autorepeat mechanism is available for mode 1; see the dedicated wiki p
 
 
 ### KNOWN BUGS: (Work in progress):
-* When the battery gets fully charged (or when the specified duration expires), the systems sometimes seems to automatically change to mode6 (Self consume - Charge an Discharge), this mode does not limit PV anymore and may export power when prices are still negative. Further work is necassary to understand this.
+* When the battery gets fully charged (or when the specified duration expires), the systems sometimes seems to automatically change to mode6 (Self consume - Charge an Discharge), this mode does not limit PV anymore and may export power when prices are still negative. Further observation is necassary to understand this.
 * In case the mode does not terminate, the new modes can be disabled with the Mode 1 Disabled selection followed by a click on the Mode 1 trigger button
 
 ***
