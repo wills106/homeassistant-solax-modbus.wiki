@@ -157,4 +157,5 @@ actions:
 mode: single
 
 ```
-To be completed ...
+
+I am using similar automations to discharge the battery to grid when injection price are high (used in summer), and to charge batteries when consumption prices are low (used in winter)
