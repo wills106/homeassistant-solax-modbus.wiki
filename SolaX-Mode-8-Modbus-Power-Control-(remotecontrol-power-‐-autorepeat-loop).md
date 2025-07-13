@@ -137,14 +137,11 @@ conditions:
   - condition: or
     conditions:
       - condition: state
-        entity_id: select.solax_remotecontrol_power_control_mode
-        state: Negative Injection Price
-      - condition: state
-        entity_id: select.solax_remotecontrol_power_control_mode
-        state: Negative Injection and Consumption Price
-      - condition: state
         entity_id: sensor.solax_modbus_power_control
         state: Self Consume - C/D Mode
+      - condition: state
+        entity_id: sensor.solax_modbus_power_control
+        state: Individual Setting – Duration Mode
   - condition: state
     entity_id: sensor.solax_modbus_power_control
     state: Individual Setting - Duration Mode
@@ -156,6 +153,7 @@ actions:
     target:
       entity_id: select.solax_remotecontrol_power_control_mode
 mode: single
+
 
 ```
 
