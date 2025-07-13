@@ -59,6 +59,8 @@ For deactivating these modes, select "Disabled" and click the trigger button aga
 ## Example automation: Negative injection prices
 This sample automation will activate the 'Negative Injection Price' mode when the battery is nearly full. We deliberately do not activate it whenever injection prices are negative, to reduce the inaccuracies of the relatively slow autorepeat loop.
 
+### Automation to start negative prices mode:
+
 ```
 alias: Negative Price - Mode 8
 description: ""
@@ -108,6 +110,53 @@ actions:
     data: {}
     target:
       entity_id: button.solax_powercontrolmode8_trigger
+mode: single
+
+```
+
+### Automation to stop negative prices mode:
+
+```
+alias: Positive Price - Mode 8
+description: ""
+triggers:
+  - entity_id:
+      - sensor.dynamic_grid_prices_injection_price
+    above: -0.0021
+    trigger: numeric_state
+  - seconds: "20"
+    minutes: /15
+    trigger: time_pattern
+  - trigger: state
+    entity_id:
+      - sensor.solax_modbus_power_control
+    from: null
+    to: Self Consume - C/D Mode
+conditions:
+  - condition: numeric_state
+    entity_id: sensor.dynamic_grid_prices_injection_price
+    above: 0
+  - condition: or
+    conditions:
+      - condition: state
+        entity_id: select.solax_remotecontrol_power_control_mode
+        state: Negative Injection Price
+      - condition: state
+        entity_id: select.solax_remotecontrol_power_control_mode
+        state: Negative Injection and Consumption Price
+      - condition: state
+        entity_id: sensor.solax_modbus_power_control
+        state: Self Consume - C/D Mode
+  - condition: state
+    entity_id: sensor.solax_modbus_power_control
+    state: Individual Setting - Duration Mode
+actions:
+  - action: select.select_option
+    metadata: {}
+    data:
+      option: Disabled
+    target:
+      entity_id: select.solax_remotecontrol_power_control_mode
 mode: single
 
 ```
