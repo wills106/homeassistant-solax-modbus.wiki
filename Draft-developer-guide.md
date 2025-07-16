@@ -76,10 +76,10 @@ To be documented:
 
 To be documented:
 
-   * register_bit: int = None
-   * write_method: int = WRITE_SINGLE_MODBUS  # WRITE_SINGLE_MOBUS or WRITE_MULTI_MODBUS or WRITE_DATA_LOCAL
-   * sensor_key: str = None  # The associated sensor key
-   * initvalue: int = None  # initial default value for WRITE_DATA_LOCAL entities
+* _register_bit_: int = None
+* _write_method_: int = WRITE_SINGLE_MODBUS  # WRITE_SINGLE_MOBUS or WRITE_MULTI_MODBUS or WRITE_DATA_LOCAL
+* _sensor_key_: str = None  # The associated sensor key
+* _initvalue_: int = None  # initial default value for WRITE_DATA_LOCAL entities
 
 
 
